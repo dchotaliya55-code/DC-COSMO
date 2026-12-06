@@ -1,4 +1,4 @@
-# SEREIN
+# SEREIN test
 
 Eight-page fictional skin and hair care brand built with ChatGPT Sites, Vinext, React, D1 and R2. Owner-only review site; do not change audience without approval.
 
