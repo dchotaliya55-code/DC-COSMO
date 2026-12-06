@@ -9,9 +9,9 @@ This folder runs natively on **Next.js 16.3.4 App Router** and deploys to **Netl
 
 ## 1. Local Preview & Studio Login
 
-1. Check `.env.local` (already created for local testing; change before production):
+1. Create or check `.env.local` (gitignored, for local testing only):
    - `OWNER_EMAIL=owner@dccosmo.local`
-   - `STUDIO_PASSWORD=dccosmo-studio-2026`
+   - `STUDIO_PASSWORD=<set-a-local-password>`
 2. Start the local dev server:
    ```powershell
    npm run dev
