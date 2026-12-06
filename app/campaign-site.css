@@ -1,0 +1,50 @@
+/* Campaign and catalogue presentation: DC COSMO's existing palette and type remain. */
+.public-site{min-height:100vh;height:auto;max-height:none;overflow:visible}
+.public-site .brand-logo img,.studio .brand-logo img,.access .brand-logo img{object-fit:contain;mix-blend-mode:multiply}
+.brand-mark{width:84px;height:84px;object-fit:contain;margin:0 auto 12px;mix-blend-mode:multiply}
+.public-site .navigation-shell{position:sticky;top:0;z-index:40;overflow:visible}
+.top-announcement{width:100%;line-height:1.45;font-size:14px;position:relative}
+.announcement-track{display:grid;position:relative}
+.announcement-message{grid-area:1/1;display:flex;align-items:center;justify-content:center;text-align:center;padding:9px 24px;min-height:42px;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s}
+.announcement-message.active{opacity:1;visibility:visible}
+.announcement-message>a,.announcement-message>span{display:block;max-width:1300px;color:inherit}
+.announcement-message>a{border-radius:4px}
+.announcement-title{font-weight:750}
+.public-site .site-header{gap:24px;min-height:84px}
+.public-site .listing-introduction{position:relative;isolation:isolate;overflow:hidden;border-radius:24px;width:min(calc(100% - clamp(32px,8vw,144px)),1680px);margin:28px auto 0;min-height:290px;display:flex;align-items:center;background:#eef5ef}
+.listing-intro-art{position:absolute;inset:0;z-index:-2}.listing-intro-art picture,.listing-intro-art img{width:100%;height:100%;display:block}.listing-intro-art img{object-fit:cover}
+.listing-introduction::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#ffffffa8 0%,#ffffff80 50%,#ffffff12 100%)}
+.listing-intro-copy{padding:48px clamp(28px,4.5vw,76px);max-width:950px}.public-site .listing-intro-copy h1{font-size:clamp(30px,2.8vw,48px);line-height:1.16;color:#183d31;max-width:21ch;margin-bottom:18px;text-wrap:balance}.listing-intro-copy p{max-width:64ch;margin:0;color:#34564a;font-size:16px;line-height:1.7}
+.public-site .catalogue-section{padding-top:34px}
+.circle-categories{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:22px 18px;padding:8px 0 28px;align-items:start;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.circle-category{min-width:0;text-align:center;padding:3px 0 8px;border-radius:14px;display:flex;flex-direction:column;align-items:center;line-height:1.4}
+.category-thumbnail{width:clamp(80px,8vw,116px);aspect-ratio:1;border-radius:50%;display:block;background:#f5f8f5;border:2px solid transparent;outline:1px solid #dfe8e1;overflow:hidden;margin-bottom:14px;padding:10px;transition:transform .2s,outline-color .2s}
+.category-thumbnail img{width:100%;height:100%;border-radius:50%;mix-blend-mode:multiply}
+.circle-category strong{font-size:14px;max-width:16ch;font-weight:700;color:#29493d}.circle-category small{font-size:13px;color:#5c6c64;margin-top:5px}
+.circle-category:hover .category-thumbnail{transform:translateY(-3px);outline-color:#155b46}.circle-category.selected .category-thumbnail{outline:2px solid var(--red);outline-offset:3px;border-color:white}.circle-category.selected strong{color:var(--red)}
+.public-site .circle-categories+.catalogue-search{margin-top:18px}
+.public-site .information-grid:empty{display:none}.public-site .structured-details:not(:has(.information-block))>h2{display:none}
+.public-site .empty-state .brand-mark{opacity:.85}
+.public-site .clinic-footer .brand-logo-footer{width:min(240px,100%);background:transparent;padding:0}
+.public-site .equipment-feature-image img{object-fit:contain;padding:24px;background:#edf4ee}
+@media(min-width:701px) and (max-width:1100px){.circle-categories{grid-template-columns:repeat(5,minmax(0,1fr))}.category-thumbnail{width:100px}}
+@media(max-width:700px){
+ .top-announcement{font-size:12px}.announcement-message{min-height:44px;padding:8px 16px;line-height:1.45}.announcement-message>a,.announcement-message>span{max-width:50ch}
+ .public-site .site-header{min-height:76px;gap:20px}.public-site .clinic-nav.mobile-open{max-height:calc(100dvh - 140px);overflow-y:auto;overscroll-behavior:contain}
+ .public-site .listing-introduction{width:calc(100% - 32px);margin-top:16px;border-radius:20px;min-height:275px}.listing-intro-copy{padding:32px 24px}.public-site .listing-intro-copy h1{font-size:32px;max-width:18ch}.listing-intro-copy p{font-size:16px;max-width:32ch}.listing-intro-art img{object-position:var(--mobile-intro-position,center)}.listing-introduction::after{background:#ffffff99}
+ .circle-categories{display:flex;overflow-x:auto;gap:18px;scroll-snap-type:x proximity;scrollbar-width:thin;padding:10px 5px 22px;margin-right:-8px;overscroll-behavior-x:contain}.circle-category{flex:0 0 104px;scroll-snap-align:start}.category-thumbnail{width:88px}.circle-category strong{font-size:13px;max-width:14ch}.circle-category small{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.announcement-message,.category-thumbnail{transition:none!important}}
+@media(min-width:701px){.circle-categories{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 24px}.circle-category{width:124px;flex:0 0 124px}}
+@media(max-width:700px){.circle-categories{flex-wrap:nowrap;justify-content:flex-start}}
+.public-site .care-grid{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.public-site .site-header .brand-logo img{max-height:56px;object-fit:contain}
+.studio .brand-logo img{max-height:64px;object-fit:contain}
+.public-site .brand-logo-footer img{max-height:80px;object-fit:contain}
+.listing-introduction::after{background:linear-gradient(90deg,#ffffffeb 0%,#ffffffe0 55%,#ffffff26 100%)}
+@media(max-width:700px){.listing-introduction::after{background:#ffffffe0}}
+@media(max-width:700px){.top-announcement{font-size:14px}.circle-category strong{font-size:14px}}
+/* A closed fixed enquiry panel must never intercept banner/category clicks or scrolling. */
+.public-site .enquiry-widget{pointer-events:none}
+.public-site .enquiry-widget .whatsapp-toggle,.public-site .enquiry-widget .panel-open{pointer-events:auto}
+.public-site .enquiry-widget .panel-closed{pointer-events:none}

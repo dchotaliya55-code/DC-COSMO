@@ -1,0 +1,13 @@
+import test from 'node:test';
+import type {Entry} from '../app/content.ts';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {entrySchema} from '../app/admin-schema.ts';
+import {mergeContent} from '../app/content-merge.ts';
+import {filterCatalogue,professionalCategories} from '../app/catalog.ts';
+const data:Entry[]=JSON.parse(readFileSync(new URL('../catalogue/records.json',import.meta.url),'utf8'));
+const company:Entry[]=JSON.parse(readFileSync(new URL('../catalogue/company.json',import.meta.url),'utf8'));
+test('all imported records validate and have unique stable IDs and navigable categories',()=>{const ids=new Set();for(const x of [...data,...company]){assert(entrySchema.safeParse(x).success,x.title);assert(!ids.has(x.id),x.id);ids.add(x.id);if(x.published&&x.kind==='equipment')assert(professionalCategories.some(c=>c.id===x.subCategory),x.title)}});
+test('private review notes and catalogue MRPs never reach published JSON',()=>{const rows=data.map(x=>({id:x.id,data:JSON.stringify(x)}));const pub=mergeContent([],rows);assert(pub.length<data.length);assert(!JSON.stringify(pub).includes('privateNotes'));assert(!JSON.stringify(pub).includes('catalogueMrp'));assert.equal(mergeContent([],rows,true).length,data.length);for(const draft of data.filter(x=>!x.published))assert(!pub.some(x=>x.id===draft.id))});
+test('strength-specific catalogue MRPs remain private and intact through a Studio save',()=>{const glycolic=data.find(x=>x.title==='Glycolic Peel');assert.deepEqual(glycolic!.variants!.map(x=>[x.strength,x.catalogueMrp]),[['10%',4000],['20%',4400],['30%',4800]]);const edited=entrySchema.parse({...glycolic!,description:'Updated verified description'});const rows=[{id:edited.id,data:JSON.stringify(edited)}];assert.equal(mergeContent([],rows)[0].description,'Updated verified description');assert.equal(mergeContent([],rows,true)[0].variants?.[2].catalogueMrp,4800);assert.equal(mergeContent([], [{id:edited.id,data:JSON.stringify({...edited,published:false})}]).length,0)});
+test('repeated peel families share one record and categories reuse the existing catalogue',()=>{assert.equal(data.filter(x=>x.title==='Hollywood Peel Solution').length,1);assert.equal(data.filter(x=>x.title==='Neutralizer').length,1);assert.equal(filterCatalogue(data,'products','daily-care').length,15);assert.equal(filterCatalogue(data,'products','serums').length,3)});

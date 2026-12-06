@@ -1,0 +1,1266 @@
+{
+  "/api/media/catalogue-2026-p02-i03.webp": {
+    "source": "/images/catalogue-2026-p02-i03.webp",
+    "page": 2,
+    "imageIndex": 3,
+    "bytes": 109674,
+    "width": 722,
+    "height": 1200
+  },
+  "/api/media/catalogue-2026-p02-i02.webp": {
+    "source": "/images/catalogue-2026-p02-i02.webp",
+    "page": 2,
+    "imageIndex": 2,
+    "bytes": 47720,
+    "width": 688,
+    "height": 934
+  },
+  "/api/media/catalogue-2026-p02-i05.webp": {
+    "source": "/images/catalogue-2026-p02-i05.webp",
+    "page": 2,
+    "imageIndex": 5,
+    "bytes": 54804,
+    "width": 1024,
+    "height": 877
+  },
+  "/api/media/catalogue-2026-p03-i03.webp": {
+    "source": "/images/catalogue-2026-p03-i03.webp",
+    "page": 3,
+    "imageIndex": 3,
+    "bytes": 37686,
+    "width": 782,
+    "height": 794
+  },
+  "/api/media/catalogue-2026-p03-i04.webp": {
+    "source": "/images/catalogue-2026-p03-i04.webp",
+    "page": 3,
+    "imageIndex": 4,
+    "bytes": 33932,
+    "width": 718,
+    "height": 729
+  },
+  "/api/media/catalogue-2026-p03-i05.webp": {
+    "source": "/images/catalogue-2026-p03-i05.webp",
+    "page": 3,
+    "imageIndex": 5,
+    "bytes": 55422,
+    "width": 799,
+    "height": 639
+  },
+  "/api/media/catalogue-2026-p03-i02.webp": {
+    "source": "/images/catalogue-2026-p03-i02.webp",
+    "page": 3,
+    "imageIndex": 2,
+    "bytes": 35286,
+    "width": 743,
+    "height": 666
+  },
+  "/api/media/catalogue-2026-p03-i06.webp": {
+    "source": "/images/catalogue-2026-p03-i06.webp",
+    "page": 3,
+    "imageIndex": 6,
+    "bytes": 14262,
+    "width": 335,
+    "height": 339
+  },
+  "/api/media/catalogue-2026-p04-i02.webp": {
+    "source": "/images/catalogue-2026-p04-i02.webp",
+    "page": 4,
+    "imageIndex": 2,
+    "bytes": 18226,
+    "width": 364,
+    "height": 378
+  },
+  "/api/media/catalogue-2026-p04-i03.webp": {
+    "source": "/images/catalogue-2026-p04-i03.webp",
+    "page": 4,
+    "imageIndex": 3,
+    "bytes": 40502,
+    "width": 770,
+    "height": 597
+  },
+  "/api/media/catalogue-2026-p04-i04.webp": {
+    "source": "/images/catalogue-2026-p04-i04.webp",
+    "page": 4,
+    "imageIndex": 4,
+    "bytes": 38662,
+    "width": 594,
+    "height": 420
+  },
+  "/api/media/catalogue-2026-p04-i05.webp": {
+    "source": "/images/catalogue-2026-p04-i05.webp",
+    "page": 4,
+    "imageIndex": 5,
+    "bytes": 29054,
+    "width": 424,
+    "height": 500
+  },
+  "/api/media/catalogue-2026-p05-i01.webp": {
+    "source": "/images/catalogue-2026-p05-i01.webp",
+    "page": 5,
+    "imageIndex": 1,
+    "bytes": 23854,
+    "width": 268,
+    "height": 459
+  },
+  "/api/media/catalogue-2026-p05-i04.webp": {
+    "source": "/images/catalogue-2026-p05-i04.webp",
+    "page": 5,
+    "imageIndex": 4,
+    "bytes": 32386,
+    "width": 297,
+    "height": 577
+  },
+  "/api/media/catalogue-2026-p05-i02.webp": {
+    "source": "/images/catalogue-2026-p05-i02.webp",
+    "page": 5,
+    "imageIndex": 2,
+    "bytes": 83766,
+    "width": 1022,
+    "height": 869
+  },
+  "/api/media/catalogue-2026-p05-i03.webp": {
+    "source": "/images/catalogue-2026-p05-i03.webp",
+    "page": 5,
+    "imageIndex": 3,
+    "bytes": 18220,
+    "width": 561,
+    "height": 120
+  },
+  "/api/media/catalogue-2026-p05-i05.webp": {
+    "source": "/images/catalogue-2026-p05-i05.webp",
+    "page": 5,
+    "imageIndex": 5,
+    "bytes": 49454,
+    "width": 602,
+    "height": 538
+  },
+  "/api/media/catalogue-2026-p05-i06.webp": {
+    "source": "/images/catalogue-2026-p05-i06.webp",
+    "page": 5,
+    "imageIndex": 6,
+    "bytes": 15286,
+    "width": 174,
+    "height": 375
+  },
+  "/api/media/catalogue-2026-p04-i06.webp": {
+    "source": "/images/catalogue-2026-p04-i06.webp",
+    "page": 4,
+    "imageIndex": 6,
+    "bytes": 14214,
+    "width": 442,
+    "height": 168
+  },
+  "/api/media/catalogue-2026-p04-i07.webp": {
+    "source": "/images/catalogue-2026-p04-i07.webp",
+    "page": 4,
+    "imageIndex": 7,
+    "bytes": 15606,
+    "width": 413,
+    "height": 141
+  },
+  "/api/media/catalogue-2026-p06-i01.webp": {
+    "source": "/images/catalogue-2026-p06-i01.webp",
+    "page": 6,
+    "imageIndex": 1,
+    "bytes": 30562,
+    "width": 328,
+    "height": 333
+  },
+  "/api/media/catalogue-2026-p06-i02.webp": {
+    "source": "/images/catalogue-2026-p06-i02.webp",
+    "page": 6,
+    "imageIndex": 2,
+    "bytes": 89890,
+    "width": 508,
+    "height": 1036
+  },
+  "/api/media/catalogue-2026-p06-i05.webp": {
+    "source": "/images/catalogue-2026-p06-i05.webp",
+    "page": 6,
+    "imageIndex": 5,
+    "bytes": 78008,
+    "width": 537,
+    "height": 1006
+  },
+  "/api/media/catalogue-2026-p06-i03.webp": {
+    "source": "/images/catalogue-2026-p06-i03.webp",
+    "page": 6,
+    "imageIndex": 3,
+    "bytes": 41830,
+    "width": 538,
+    "height": 1068
+  },
+  "/api/media/catalogue-2026-p06-i04.webp": {
+    "source": "/images/catalogue-2026-p06-i04.webp",
+    "page": 6,
+    "imageIndex": 4,
+    "bytes": 75880,
+    "width": 882,
+    "height": 1061
+  },
+  "/api/media/catalogue-2026-p07-i02.webp": {
+    "source": "/images/catalogue-2026-p07-i02.webp",
+    "page": 7,
+    "imageIndex": 2,
+    "bytes": 22506,
+    "width": 327,
+    "height": 405
+  },
+  "/api/media/catalogue-2026-p07-i03.webp": {
+    "source": "/images/catalogue-2026-p07-i03.webp",
+    "page": 7,
+    "imageIndex": 3,
+    "bytes": 37678,
+    "width": 359,
+    "height": 542
+  },
+  "/api/media/catalogue-2026-p07-i01.webp": {
+    "source": "/images/catalogue-2026-p07-i01.webp",
+    "page": 7,
+    "imageIndex": 1,
+    "bytes": 48754,
+    "width": 523,
+    "height": 568
+  },
+  "/api/media/catalogue-2026-p07-i07.webp": {
+    "source": "/images/catalogue-2026-p07-i07.webp",
+    "page": 7,
+    "imageIndex": 7,
+    "bytes": 41324,
+    "width": 405,
+    "height": 471
+  },
+  "/api/media/catalogue-2026-p07-i04.webp": {
+    "source": "/images/catalogue-2026-p07-i04.webp",
+    "page": 7,
+    "imageIndex": 4,
+    "bytes": 26162,
+    "width": 413,
+    "height": 452
+  },
+  "/api/media/catalogue-2026-p07-i06.webp": {
+    "source": "/images/catalogue-2026-p07-i06.webp",
+    "page": 7,
+    "imageIndex": 6,
+    "bytes": 53386,
+    "width": 572,
+    "height": 598
+  },
+  "/api/media/catalogue-2026-p07-i05.webp": {
+    "source": "/images/catalogue-2026-p07-i05.webp",
+    "page": 7,
+    "imageIndex": 5,
+    "bytes": 49314,
+    "width": 437,
+    "height": 482
+  },
+  "/api/media/catalogue-2026-p07-i09.webp": {
+    "source": "/images/catalogue-2026-p07-i09.webp",
+    "page": 7,
+    "imageIndex": 9,
+    "bytes": 28334,
+    "width": 554,
+    "height": 571
+  },
+  "/api/media/catalogue-2026-p07-i08.webp": {
+    "source": "/images/catalogue-2026-p07-i08.webp",
+    "page": 7,
+    "imageIndex": 8,
+    "bytes": 39534,
+    "width": 528,
+    "height": 553
+  },
+  "/api/media/catalogue-2026-p07-i13.webp": {
+    "source": "/images/catalogue-2026-p07-i13.webp",
+    "page": 7,
+    "imageIndex": 13,
+    "bytes": 24968,
+    "width": 439,
+    "height": 535
+  },
+  "/api/media/catalogue-2026-p07-i10.webp": {
+    "source": "/images/catalogue-2026-p07-i10.webp",
+    "page": 7,
+    "imageIndex": 10,
+    "bytes": 15394,
+    "width": 134,
+    "height": 421
+  },
+  "/api/media/catalogue-2026-p07-i11.webp": {
+    "source": "/images/catalogue-2026-p07-i11.webp",
+    "page": 7,
+    "imageIndex": 11,
+    "bytes": 13894,
+    "width": 133,
+    "height": 421
+  },
+  "/api/media/catalogue-2026-p07-i12.webp": {
+    "source": "/images/catalogue-2026-p07-i12.webp",
+    "page": 7,
+    "imageIndex": 12,
+    "bytes": 13818,
+    "width": 137,
+    "height": 421
+  },
+  "/api/media/catalogue-2026-p08-i05.webp": {
+    "source": "/images/catalogue-2026-p08-i05.webp",
+    "page": 8,
+    "imageIndex": 5,
+    "bytes": 34372,
+    "width": 590,
+    "height": 533
+  },
+  "/api/media/catalogue-2026-p08-i06.webp": {
+    "source": "/images/catalogue-2026-p08-i06.webp",
+    "page": 8,
+    "imageIndex": 6,
+    "bytes": 30012,
+    "width": 567,
+    "height": 494
+  },
+  "/api/media/catalogue-2026-p08-i01.webp": {
+    "source": "/images/catalogue-2026-p08-i01.webp",
+    "page": 8,
+    "imageIndex": 1,
+    "bytes": 24876,
+    "width": 622,
+    "height": 502
+  },
+  "/api/media/catalogue-2026-p08-i02.webp": {
+    "source": "/images/catalogue-2026-p08-i02.webp",
+    "page": 8,
+    "imageIndex": 2,
+    "bytes": 15986,
+    "width": 532,
+    "height": 508
+  },
+  "/api/media/catalogue-2026-p08-i07.webp": {
+    "source": "/images/catalogue-2026-p08-i07.webp",
+    "page": 8,
+    "imageIndex": 7,
+    "bytes": 15766,
+    "width": 500,
+    "height": 499
+  },
+  "/api/media/catalogue-2026-p08-i08.webp": {
+    "source": "/images/catalogue-2026-p08-i08.webp",
+    "page": 8,
+    "imageIndex": 8,
+    "bytes": 21862,
+    "width": 500,
+    "height": 500
+  },
+  "/api/media/catalogue-2026-p08-i03.webp": {
+    "source": "/images/catalogue-2026-p08-i03.webp",
+    "page": 8,
+    "imageIndex": 3,
+    "bytes": 31540,
+    "width": 367,
+    "height": 616
+  },
+  "/api/media/catalogue-2026-p08-i04.webp": {
+    "source": "/images/catalogue-2026-p08-i04.webp",
+    "page": 8,
+    "imageIndex": 4,
+    "bytes": 32706,
+    "width": 280,
+    "height": 675
+  },
+  "/api/media/catalogue-2026-p08-i09.webp": {
+    "source": "/images/catalogue-2026-p08-i09.webp",
+    "page": 8,
+    "imageIndex": 9,
+    "bytes": 31630,
+    "width": 342,
+    "height": 557
+  },
+  "/api/media/catalogue-2026-p08-i10.webp": {
+    "source": "/images/catalogue-2026-p08-i10.webp",
+    "page": 8,
+    "imageIndex": 10,
+    "bytes": 8230,
+    "width": 149,
+    "height": 278
+  },
+  "/api/media/catalogue-2026-p08-i12.webp": {
+    "source": "/images/catalogue-2026-p08-i12.webp",
+    "page": 8,
+    "imageIndex": 12,
+    "bytes": 34608,
+    "width": 534,
+    "height": 468
+  },
+  "/api/media/catalogue-2026-p09-i11.webp": {
+    "source": "/images/catalogue-2026-p09-i11.webp",
+    "page": 9,
+    "imageIndex": 11,
+    "bytes": 52208,
+    "width": 455,
+    "height": 448
+  },
+  "/api/media/catalogue-2026-p09-i01.webp": {
+    "source": "/images/catalogue-2026-p09-i01.webp",
+    "page": 9,
+    "imageIndex": 1,
+    "bytes": 24636,
+    "width": 482,
+    "height": 482
+  },
+  "/api/media/catalogue-2026-p09-i08.webp": {
+    "source": "/images/catalogue-2026-p09-i08.webp",
+    "page": 9,
+    "imageIndex": 8,
+    "bytes": 22806,
+    "width": 521,
+    "height": 448
+  },
+  "/api/media/catalogue-2026-p09-i02.webp": {
+    "source": "/images/catalogue-2026-p09-i02.webp",
+    "page": 9,
+    "imageIndex": 2,
+    "bytes": 25254,
+    "width": 477,
+    "height": 448
+  },
+  "/api/media/catalogue-2026-p09-i09.webp": {
+    "source": "/images/catalogue-2026-p09-i09.webp",
+    "page": 9,
+    "imageIndex": 9,
+    "bytes": 22140,
+    "width": 521,
+    "height": 450
+  },
+  "/api/media/catalogue-2026-p09-i10.webp": {
+    "source": "/images/catalogue-2026-p09-i10.webp",
+    "page": 9,
+    "imageIndex": 10,
+    "bytes": 25886,
+    "width": 500,
+    "height": 500
+  },
+  "/api/media/catalogue-2026-p09-i07.webp": {
+    "source": "/images/catalogue-2026-p09-i07.webp",
+    "page": 9,
+    "imageIndex": 7,
+    "bytes": 23570,
+    "width": 401,
+    "height": 281
+  },
+  "/api/media/catalogue-2026-p09-i04.webp": {
+    "source": "/images/catalogue-2026-p09-i04.webp",
+    "page": 9,
+    "imageIndex": 4,
+    "bytes": 24534,
+    "width": 392,
+    "height": 449
+  },
+  "/api/media/catalogue-2026-p09-i12.webp": {
+    "source": "/images/catalogue-2026-p09-i12.webp",
+    "page": 9,
+    "imageIndex": 12,
+    "bytes": 9262,
+    "width": 216,
+    "height": 250
+  },
+  "/api/media/catalogue-2026-p09-i13.webp": {
+    "source": "/images/catalogue-2026-p09-i13.webp",
+    "page": 9,
+    "imageIndex": 13,
+    "bytes": 6634,
+    "width": 170,
+    "height": 438
+  },
+  "/api/media/catalogue-2026-p09-i15.webp": {
+    "source": "/images/catalogue-2026-p09-i15.webp",
+    "page": 9,
+    "imageIndex": 15,
+    "bytes": 17796,
+    "width": 177,
+    "height": 452
+  },
+  "/api/media/catalogue-2026-p09-i14.webp": {
+    "source": "/images/catalogue-2026-p09-i14.webp",
+    "page": 9,
+    "imageIndex": 14,
+    "bytes": 21370,
+    "width": 285,
+    "height": 357
+  },
+  "/api/media/catalogue-2026-p10-i02.webp": {
+    "source": "/images/catalogue-2026-p10-i02.webp",
+    "page": 10,
+    "imageIndex": 2,
+    "bytes": 16178,
+    "width": 327,
+    "height": 359
+  },
+  "/api/media/catalogue-2026-p10-i10.webp": {
+    "source": "/images/catalogue-2026-p10-i10.webp",
+    "page": 10,
+    "imageIndex": 10,
+    "bytes": 30544,
+    "width": 506,
+    "height": 375
+  },
+  "/api/media/catalogue-2026-p10-i07.webp": {
+    "source": "/images/catalogue-2026-p10-i07.webp",
+    "page": 10,
+    "imageIndex": 7,
+    "bytes": 19970,
+    "width": 426,
+    "height": 289
+  },
+  "/api/media/catalogue-2026-p10-i11.webp": {
+    "source": "/images/catalogue-2026-p10-i11.webp",
+    "page": 10,
+    "imageIndex": 11,
+    "bytes": 13866,
+    "width": 293,
+    "height": 362
+  },
+  "/api/media/catalogue-2026-p10-i08.webp": {
+    "source": "/images/catalogue-2026-p10-i08.webp",
+    "page": 10,
+    "imageIndex": 8,
+    "bytes": 35234,
+    "width": 376,
+    "height": 314
+  },
+  "/api/media/catalogue-2026-p10-i12.webp": {
+    "source": "/images/catalogue-2026-p10-i12.webp",
+    "page": 10,
+    "imageIndex": 12,
+    "bytes": 14436,
+    "width": 335,
+    "height": 182
+  },
+  "/api/media/catalogue-2026-p10-i03.webp": {
+    "source": "/images/catalogue-2026-p10-i03.webp",
+    "page": 10,
+    "imageIndex": 3,
+    "bytes": 29498,
+    "width": 486,
+    "height": 479
+  },
+  "/api/media/catalogue-2026-p10-i06.webp": {
+    "source": "/images/catalogue-2026-p10-i06.webp",
+    "page": 10,
+    "imageIndex": 6,
+    "bytes": 20488,
+    "width": 266,
+    "height": 214
+  },
+  "/api/media/catalogue-2026-p10-i04.webp": {
+    "source": "/images/catalogue-2026-p10-i04.webp",
+    "page": 10,
+    "imageIndex": 4,
+    "bytes": 19540,
+    "width": 442,
+    "height": 301
+  },
+  "/api/media/catalogue-2026-p10-i09.webp": {
+    "source": "/images/catalogue-2026-p10-i09.webp",
+    "page": 10,
+    "imageIndex": 9,
+    "bytes": 14092,
+    "width": 277,
+    "height": 230
+  },
+  "/api/media/catalogue-2026-p10-i14.webp": {
+    "source": "/images/catalogue-2026-p10-i14.webp",
+    "page": 10,
+    "imageIndex": 14,
+    "bytes": 30018,
+    "width": 559,
+    "height": 452
+  },
+  "/api/media/catalogue-2026-p10-i13.webp": {
+    "source": "/images/catalogue-2026-p10-i13.webp",
+    "page": 10,
+    "imageIndex": 13,
+    "bytes": 19424,
+    "width": 500,
+    "height": 272
+  },
+  "/api/media/catalogue-2026-p11-i03.webp": {
+    "source": "/images/catalogue-2026-p11-i03.webp",
+    "page": 11,
+    "imageIndex": 3,
+    "bytes": 62232,
+    "width": 560,
+    "height": 1126
+  },
+  "/api/media/catalogue-2026-p11-i02.webp": {
+    "source": "/images/catalogue-2026-p11-i02.webp",
+    "page": 11,
+    "imageIndex": 2,
+    "bytes": 43024,
+    "width": 315,
+    "height": 1134
+  },
+  "/api/media/catalogue-2026-p11-i04.webp": {
+    "source": "/images/catalogue-2026-p11-i04.webp",
+    "page": 11,
+    "imageIndex": 4,
+    "bytes": 35206,
+    "width": 434,
+    "height": 1200
+  },
+  "/api/media/catalogue-2026-p11-i05.webp": {
+    "source": "/images/catalogue-2026-p11-i05.webp",
+    "page": 11,
+    "imageIndex": 5,
+    "bytes": 42904,
+    "width": 668,
+    "height": 999
+  },
+  "/api/media/catalogue-2026-p11-i06.webp": {
+    "source": "/images/catalogue-2026-p11-i06.webp",
+    "page": 11,
+    "imageIndex": 6,
+    "bytes": 23198,
+    "width": 416,
+    "height": 308
+  },
+  "/api/media/catalogue-2026-p11-i07.webp": {
+    "source": "/images/catalogue-2026-p11-i07.webp",
+    "page": 11,
+    "imageIndex": 7,
+    "bytes": 26214,
+    "width": 327,
+    "height": 339
+  },
+  "/api/media/catalogue-2026-p12-i02.webp": {
+    "source": "/images/catalogue-2026-p12-i02.webp",
+    "page": 12,
+    "imageIndex": 2,
+    "bytes": 12074,
+    "width": 203,
+    "height": 375
+  },
+  "/api/media/catalogue-2026-p12-i03.webp": {
+    "source": "/images/catalogue-2026-p12-i03.webp",
+    "page": 12,
+    "imageIndex": 3,
+    "bytes": 15982,
+    "width": 214,
+    "height": 447
+  },
+  "/api/media/catalogue-2026-p12-i04.webp": {
+    "source": "/images/catalogue-2026-p12-i04.webp",
+    "page": 12,
+    "imageIndex": 4,
+    "bytes": 25182,
+    "width": 254,
+    "height": 500
+  },
+  "/api/media/catalogue-2026-p12-i05.webp": {
+    "source": "/images/catalogue-2026-p12-i05.webp",
+    "page": 12,
+    "imageIndex": 5,
+    "bytes": 33998,
+    "width": 274,
+    "height": 684
+  },
+  "/api/media/catalogue-2026-p12-i06.webp": {
+    "source": "/images/catalogue-2026-p12-i06.webp",
+    "page": 12,
+    "imageIndex": 6,
+    "bytes": 14302,
+    "width": 178,
+    "height": 500
+  },
+  "/api/media/catalogue-2026-p13-i12.webp": {
+    "source": "/images/catalogue-2026-p13-i12.webp",
+    "page": 13,
+    "imageIndex": 12,
+    "bytes": 74580,
+    "width": 713,
+    "height": 915
+  },
+  "/api/media/catalogue-2026-p13-i10.webp": {
+    "source": "/images/catalogue-2026-p13-i10.webp",
+    "page": 13,
+    "imageIndex": 10,
+    "bytes": 46626,
+    "width": 305,
+    "height": 699
+  },
+  "/api/media/catalogue-2026-p13-i09.webp": {
+    "source": "/images/catalogue-2026-p13-i09.webp",
+    "page": 13,
+    "imageIndex": 9,
+    "bytes": 29882,
+    "width": 184,
+    "height": 540
+  },
+  "/api/media/catalogue-2026-p13-i02.webp": {
+    "source": "/images/catalogue-2026-p13-i02.webp",
+    "page": 13,
+    "imageIndex": 2,
+    "bytes": 41894,
+    "width": 800,
+    "height": 800
+  },
+  "/api/media/catalogue-2026-p13-i03.webp": {
+    "source": "/images/catalogue-2026-p13-i03.webp",
+    "page": 13,
+    "imageIndex": 3,
+    "bytes": 20868,
+    "width": 578,
+    "height": 578
+  },
+  "/api/media/catalogue-2026-p13-i14.webp": {
+    "source": "/images/catalogue-2026-p13-i14.webp",
+    "page": 13,
+    "imageIndex": 14,
+    "bytes": 20458,
+    "width": 696,
+    "height": 374
+  },
+  "/api/media/catalogue-2026-p13-i13.webp": {
+    "source": "/images/catalogue-2026-p13-i13.webp",
+    "page": 13,
+    "imageIndex": 13,
+    "bytes": 22984,
+    "width": 276,
+    "height": 504
+  },
+  "/api/media/catalogue-2026-p14-i04.webp": {
+    "source": "/images/catalogue-2026-p14-i04.webp",
+    "page": 14,
+    "imageIndex": 4,
+    "bytes": 18638,
+    "width": 420,
+    "height": 500
+  },
+  "/api/media/catalogue-2026-p14-i03.webp": {
+    "source": "/images/catalogue-2026-p14-i03.webp",
+    "page": 14,
+    "imageIndex": 3,
+    "bytes": 34456,
+    "width": 388,
+    "height": 642
+  },
+  "/api/media/catalogue-2026-p14-i05.webp": {
+    "source": "/images/catalogue-2026-p14-i05.webp",
+    "page": 14,
+    "imageIndex": 5,
+    "bytes": 55028,
+    "width": 520,
+    "height": 375
+  },
+  "/api/media/catalogue-2026-p14-i06.webp": {
+    "source": "/images/catalogue-2026-p14-i06.webp",
+    "page": 14,
+    "imageIndex": 6,
+    "bytes": 83774,
+    "width": 464,
+    "height": 538
+  },
+  "/api/media/catalogue-2026-p14-i08.webp": {
+    "source": "/images/catalogue-2026-p14-i08.webp",
+    "page": 14,
+    "imageIndex": 8,
+    "bytes": 44114,
+    "width": 577,
+    "height": 433
+  },
+  "/api/media/catalogue-2026-p14-i07.webp": {
+    "source": "/images/catalogue-2026-p14-i07.webp",
+    "page": 14,
+    "imageIndex": 7,
+    "bytes": 28388,
+    "width": 349,
+    "height": 350
+  },
+  "/api/media/catalogue-2026-p14-i09.webp": {
+    "source": "/images/catalogue-2026-p14-i09.webp",
+    "page": 14,
+    "imageIndex": 9,
+    "bytes": 18484,
+    "width": 265,
+    "height": 500
+  },
+  "/api/media/catalogue-2026-p15-i06.webp": {
+    "source": "/images/catalogue-2026-p15-i06.webp",
+    "page": 15,
+    "imageIndex": 6,
+    "bytes": 22422,
+    "width": 417,
+    "height": 353
+  },
+  "/api/media/catalogue-2026-p15-i05.webp": {
+    "source": "/images/catalogue-2026-p15-i05.webp",
+    "page": 15,
+    "imageIndex": 5,
+    "bytes": 34672,
+    "width": 708,
+    "height": 829
+  },
+  "/api/media/catalogue-2026-p15-i04.webp": {
+    "source": "/images/catalogue-2026-p15-i04.webp",
+    "page": 15,
+    "imageIndex": 4,
+    "bytes": 12178,
+    "width": 239,
+    "height": 408
+  },
+  "/api/media/catalogue-2026-p15-i08.webp": {
+    "source": "/images/catalogue-2026-p15-i08.webp",
+    "page": 15,
+    "imageIndex": 8,
+    "bytes": 34250,
+    "width": 517,
+    "height": 697
+  },
+  "/api/media/catalogue-2026-p15-i11.webp": {
+    "source": "/images/catalogue-2026-p15-i11.webp",
+    "page": 15,
+    "imageIndex": 11,
+    "bytes": 40342,
+    "width": 507,
+    "height": 707
+  },
+  "/api/media/catalogue-2026-p15-i07.webp": {
+    "source": "/images/catalogue-2026-p15-i07.webp",
+    "page": 15,
+    "imageIndex": 7,
+    "bytes": 21312,
+    "width": 399,
+    "height": 702
+  },
+  "/api/media/catalogue-2026-p15-i10.webp": {
+    "source": "/images/catalogue-2026-p15-i10.webp",
+    "page": 15,
+    "imageIndex": 10,
+    "bytes": 37766,
+    "width": 462,
+    "height": 702
+  },
+  "/api/media/catalogue-2026-p15-i09.webp": {
+    "source": "/images/catalogue-2026-p15-i09.webp",
+    "page": 15,
+    "imageIndex": 9,
+    "bytes": 49414,
+    "width": 526,
+    "height": 698
+  },
+  "/api/media/catalogue-2026-p16-i02.webp": {
+    "source": "/images/catalogue-2026-p16-i02.webp",
+    "page": 16,
+    "imageIndex": 2,
+    "bytes": 72356,
+    "width": 709,
+    "height": 1054
+  },
+  "/api/media/catalogue-2026-p16-i07.webp": {
+    "source": "/images/catalogue-2026-p16-i07.webp",
+    "page": 16,
+    "imageIndex": 7,
+    "bytes": 18280,
+    "width": 666,
+    "height": 375
+  },
+  "/api/media/catalogue-2026-p16-i03.webp": {
+    "source": "/images/catalogue-2026-p16-i03.webp",
+    "page": 16,
+    "imageIndex": 3,
+    "bytes": 64528,
+    "width": 611,
+    "height": 1005
+  },
+  "/api/media/catalogue-2026-p18-i02.webp": {
+    "source": "/images/catalogue-2026-p18-i02.webp",
+    "page": 18,
+    "imageIndex": 2,
+    "bytes": 42632,
+    "width": 402,
+    "height": 1062
+  },
+  "/api/media/catalogue-2026-p18-i10.webp": {
+    "source": "/images/catalogue-2026-p18-i10.webp",
+    "page": 18,
+    "imageIndex": 10,
+    "bytes": 40640,
+    "width": 399,
+    "height": 1053
+  },
+  "/api/media/catalogue-2026-p18-i03.webp": {
+    "source": "/images/catalogue-2026-p18-i03.webp",
+    "page": 18,
+    "imageIndex": 3,
+    "bytes": 43024,
+    "width": 410,
+    "height": 1063
+  },
+  "/api/media/catalogue-2026-p18-i07.webp": {
+    "source": "/images/catalogue-2026-p18-i07.webp",
+    "page": 18,
+    "imageIndex": 7,
+    "bytes": 47366,
+    "width": 386,
+    "height": 1077
+  },
+  "/api/media/catalogue-2026-p18-i14.webp": {
+    "source": "/images/catalogue-2026-p18-i14.webp",
+    "page": 18,
+    "imageIndex": 14,
+    "bytes": 23510,
+    "width": 218,
+    "height": 646
+  },
+  "/api/media/catalogue-2026-p19-i08.webp": {
+    "source": "/images/catalogue-2026-p19-i08.webp",
+    "page": 19,
+    "imageIndex": 8,
+    "bytes": 29004,
+    "width": 290,
+    "height": 644
+  },
+  "/api/media/catalogue-2026-p19-i10.webp": {
+    "source": "/images/catalogue-2026-p19-i10.webp",
+    "page": 19,
+    "imageIndex": 10,
+    "bytes": 17076,
+    "width": 233,
+    "height": 685
+  },
+  "/api/media/catalogue-2026-p19-i20.webp": {
+    "source": "/images/catalogue-2026-p19-i20.webp",
+    "page": 19,
+    "imageIndex": 20,
+    "bytes": 18368,
+    "width": 194,
+    "height": 715
+  },
+  "/api/media/catalogue-2026-p19-i13.webp": {
+    "source": "/images/catalogue-2026-p19-i13.webp",
+    "page": 19,
+    "imageIndex": 13,
+    "bytes": 13566,
+    "width": 313,
+    "height": 408
+  },
+  "/api/media/catalogue-2026-p19-i03.webp": {
+    "source": "/images/catalogue-2026-p19-i03.webp",
+    "page": 19,
+    "imageIndex": 3,
+    "bytes": 23236,
+    "width": 579,
+    "height": 341
+  },
+  "/api/media/catalogue-2026-p19-i01.webp": {
+    "source": "/images/catalogue-2026-p19-i01.webp",
+    "page": 19,
+    "imageIndex": 1,
+    "bytes": 31804,
+    "width": 690,
+    "height": 404
+  },
+  "/api/media/catalogue-2026-p19-i18.webp": {
+    "source": "/images/catalogue-2026-p19-i18.webp",
+    "page": 19,
+    "imageIndex": 18,
+    "bytes": 44332,
+    "width": 764,
+    "height": 457
+  },
+  "/api/media/catalogue-2026-p19-i15.webp": {
+    "source": "/images/catalogue-2026-p19-i15.webp",
+    "page": 19,
+    "imageIndex": 15,
+    "bytes": 15090,
+    "width": 386,
+    "height": 375
+  },
+  "/api/media/catalogue-2026-p19-i16.webp": {
+    "source": "/images/catalogue-2026-p19-i16.webp",
+    "page": 19,
+    "imageIndex": 16,
+    "bytes": 12486,
+    "width": 334,
+    "height": 309
+  },
+  "/api/media/catalogue-2026-p20-i01.webp": {
+    "source": "/images/catalogue-2026-p20-i01.webp",
+    "page": 20,
+    "imageIndex": 1,
+    "bytes": 25582,
+    "width": 548,
+    "height": 380
+  },
+  "/api/media/catalogue-2026-p20-i05.webp": {
+    "source": "/images/catalogue-2026-p20-i05.webp",
+    "page": 20,
+    "imageIndex": 5,
+    "bytes": 31872,
+    "width": 418,
+    "height": 692
+  },
+  "/api/media/catalogue-2026-p20-i08.webp": {
+    "source": "/images/catalogue-2026-p20-i08.webp",
+    "page": 20,
+    "imageIndex": 8,
+    "bytes": 29506,
+    "width": 551,
+    "height": 401
+  },
+  "/api/media/catalogue-2026-p20-i09.webp": {
+    "source": "/images/catalogue-2026-p20-i09.webp",
+    "page": 20,
+    "imageIndex": 9,
+    "bytes": 25212,
+    "width": 416,
+    "height": 657
+  },
+  "/api/media/catalogue-2026-p20-i11.webp": {
+    "source": "/images/catalogue-2026-p20-i11.webp",
+    "page": 20,
+    "imageIndex": 11,
+    "bytes": 18154,
+    "width": 172,
+    "height": 614
+  },
+  "/api/media/catalogue-2026-p20-i12.webp": {
+    "source": "/images/catalogue-2026-p20-i12.webp",
+    "page": 20,
+    "imageIndex": 12,
+    "bytes": 26276,
+    "width": 221,
+    "height": 705
+  },
+  "/api/media/catalogue-2026-p20-i15.webp": {
+    "source": "/images/catalogue-2026-p20-i15.webp",
+    "page": 20,
+    "imageIndex": 15,
+    "bytes": 14488,
+    "width": 167,
+    "height": 669
+  },
+  "/api/media/catalogue-2026-p20-i20.webp": {
+    "source": "/images/catalogue-2026-p20-i20.webp",
+    "page": 20,
+    "imageIndex": 20,
+    "bytes": 13622,
+    "width": 273,
+    "height": 317
+  },
+  "/api/media/catalogue-2026-p20-i21.webp": {
+    "source": "/images/catalogue-2026-p20-i21.webp",
+    "page": 20,
+    "imageIndex": 21,
+    "bytes": 8936,
+    "width": 125,
+    "height": 367
+  },
+  "/api/media/catalogue-2026-p21-i01.webp": {
+    "source": "/images/catalogue-2026-p21-i01.webp",
+    "page": 21,
+    "imageIndex": 1,
+    "bytes": 52542,
+    "width": 615,
+    "height": 610
+  },
+  "/api/media/catalogue-2026-p21-i03.webp": {
+    "source": "/images/catalogue-2026-p21-i03.webp",
+    "page": 21,
+    "imageIndex": 3,
+    "bytes": 44208,
+    "width": 602,
+    "height": 596
+  },
+  "/api/media/catalogue-2026-p21-i04.webp": {
+    "source": "/images/catalogue-2026-p21-i04.webp",
+    "page": 21,
+    "imageIndex": 4,
+    "bytes": 45364,
+    "width": 587,
+    "height": 539
+  },
+  "/api/media/catalogue-2026-p21-i07.webp": {
+    "source": "/images/catalogue-2026-p21-i07.webp",
+    "page": 21,
+    "imageIndex": 7,
+    "bytes": 53652,
+    "width": 717,
+    "height": 474
+  },
+  "/api/media/catalogue-2026-p21-i09.webp": {
+    "source": "/images/catalogue-2026-p21-i09.webp",
+    "page": 21,
+    "imageIndex": 9,
+    "bytes": 40076,
+    "width": 501,
+    "height": 622
+  },
+  "/api/media/catalogue-2026-p21-i05.webp": {
+    "source": "/images/catalogue-2026-p21-i05.webp",
+    "page": 21,
+    "imageIndex": 5,
+    "bytes": 49774,
+    "width": 447,
+    "height": 559
+  },
+  "/api/media/catalogue-2026-p21-i06.webp": {
+    "source": "/images/catalogue-2026-p21-i06.webp",
+    "page": 21,
+    "imageIndex": 6,
+    "bytes": 18272,
+    "width": 310,
+    "height": 227
+  },
+  "/api/media/catalogue-2026-p21-i08.webp": {
+    "source": "/images/catalogue-2026-p21-i08.webp",
+    "page": 21,
+    "imageIndex": 8,
+    "bytes": 9400,
+    "width": 117,
+    "height": 327
+  },
+  "/api/media/catalogue-2026-p22-i01.webp": {
+    "source": "/images/catalogue-2026-p22-i01.webp",
+    "page": 22,
+    "imageIndex": 1,
+    "bytes": 15356,
+    "width": 320,
+    "height": 283
+  },
+  "/api/media/catalogue-2026-p22-i02.webp": {
+    "source": "/images/catalogue-2026-p22-i02.webp",
+    "page": 22,
+    "imageIndex": 2,
+    "bytes": 9106,
+    "width": 309,
+    "height": 243
+  },
+  "/api/media/catalogue-2026-p22-i05.webp": {
+    "source": "/images/catalogue-2026-p22-i05.webp",
+    "page": 22,
+    "imageIndex": 5,
+    "bytes": 20666,
+    "width": 537,
+    "height": 555
+  },
+  "/api/media/catalogue-2026-p22-i03.webp": {
+    "source": "/images/catalogue-2026-p22-i03.webp",
+    "page": 22,
+    "imageIndex": 3,
+    "bytes": 18504,
+    "width": 265,
+    "height": 263
+  },
+  "/api/media/catalogue-2026-p22-i04.webp": {
+    "source": "/images/catalogue-2026-p22-i04.webp",
+    "page": 22,
+    "imageIndex": 4,
+    "bytes": 21602,
+    "width": 399,
+    "height": 524
+  },
+  "/api/media/catalogue-2026-p22-i13.webp": {
+    "source": "/images/catalogue-2026-p22-i13.webp",
+    "page": 22,
+    "imageIndex": 13,
+    "bytes": 30618,
+    "width": 287,
+    "height": 371
+  },
+  "/api/media/catalogue-2026-p22-i07.webp": {
+    "source": "/images/catalogue-2026-p22-i07.webp",
+    "page": 22,
+    "imageIndex": 7,
+    "bytes": 15324,
+    "width": 348,
+    "height": 321
+  },
+  "/api/media/catalogue-2026-p22-i08.webp": {
+    "source": "/images/catalogue-2026-p22-i08.webp",
+    "page": 22,
+    "imageIndex": 8,
+    "bytes": 16752,
+    "width": 344,
+    "height": 375
+  },
+  "/api/media/catalogue-2026-p22-i11.webp": {
+    "source": "/images/catalogue-2026-p22-i11.webp",
+    "page": 22,
+    "imageIndex": 11,
+    "bytes": 10256,
+    "width": 341,
+    "height": 311
+  },
+  "/api/media/catalogue-2026-p22-i12.webp": {
+    "source": "/images/catalogue-2026-p22-i12.webp",
+    "page": 22,
+    "imageIndex": 12,
+    "bytes": 7638,
+    "width": 229,
+    "height": 225
+  },
+  "/api/media/catalogue-2026-p23-i01.webp": {
+    "source": "/images/catalogue-2026-p23-i01.webp",
+    "page": 23,
+    "imageIndex": 1,
+    "bytes": 24554,
+    "width": 767,
+    "height": 767
+  },
+  "/api/media/catalogue-2026-p23-i02.webp": {
+    "source": "/images/catalogue-2026-p23-i02.webp",
+    "page": 23,
+    "imageIndex": 2,
+    "bytes": 31992,
+    "width": 630,
+    "height": 396
+  },
+  "/api/media/catalogue-2026-p23-i03.webp": {
+    "source": "/images/catalogue-2026-p23-i03.webp",
+    "page": 23,
+    "imageIndex": 3,
+    "bytes": 41474,
+    "width": 891,
+    "height": 769
+  },
+  "/api/media/catalogue-2026-p23-i05.webp": {
+    "source": "/images/catalogue-2026-p23-i05.webp",
+    "page": 23,
+    "imageIndex": 5,
+    "bytes": 29502,
+    "width": 679,
+    "height": 684
+  },
+  "/api/media/catalogue-2026-p23-i08.webp": {
+    "source": "/images/catalogue-2026-p23-i08.webp",
+    "page": 23,
+    "imageIndex": 8,
+    "bytes": 33990,
+    "width": 930,
+    "height": 550
+  },
+  "/api/media/catalogue-2026-p23-i06.webp": {
+    "source": "/images/catalogue-2026-p23-i06.webp",
+    "page": 23,
+    "imageIndex": 6,
+    "bytes": 14958,
+    "width": 247,
+    "height": 328
+  },
+  "/api/media/catalogue-2026-p23-i04.webp": {
+    "source": "/images/catalogue-2026-p23-i04.webp",
+    "page": 23,
+    "imageIndex": 4,
+    "bytes": 17508,
+    "width": 476,
+    "height": 592
+  },
+  "/api/media/catalogue-2026-glycolic-composite.webp": {
+    "source": "/images/catalogue-2026-glycolic-composite.webp",
+    "page": 18,
+    "imageIndex": "12+13",
+    "bytes": 41722,
+    "width": 414,
+    "height": 1063
+  }
+}

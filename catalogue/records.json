@@ -1,0 +1,3568 @@
+[
+  {
+    "id": "dc-mda-aqua-glow-pro-rf-10-in-1",
+    "kind": "equipment",
+    "title": "MDA Aqua Glow Pro RF 10 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 100,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      2
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p02-i03.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-mda-aqua-glow-pro-5-in-1",
+    "kind": "equipment",
+    "title": "MDA Aqua Glow Pro 5 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 101,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      2
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p02-i02.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-mda-crystal-diamond-oxyjet-3-in-1",
+    "kind": "equipment",
+    "title": "MDA Crystal, Diamond & Oxyjet 3 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 102,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      2
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p02-i05.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-non-invasive-radio-frequency-2-in-1",
+    "kind": "equipment",
+    "title": "Non-Invasive Radio Frequency 2 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 103,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      3
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p03-i03.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-rf-cautery-machine",
+    "kind": "equipment",
+    "title": "RF Cautery Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 104,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      3
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p03-i04.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-skin-cautery-machine",
+    "kind": "equipment",
+    "title": "Skin Cautery Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 105,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      3
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p03-i05.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-meso-electroporation-machine",
+    "kind": "equipment",
+    "title": "Meso Electroporation Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 106,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      3
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p03-i02.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-digital-ultrasonic-machine",
+    "kind": "equipment",
+    "title": "Digital Ultrasonic Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 107,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      3
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p03-i06.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-mesotherapy-hot-cold-ultrasonic-microcurrent-5-in-1",
+    "kind": "equipment",
+    "title": "Mesotherapy Hot & Cold, Ultrasonic & Microcurrent 5 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 108,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      4
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p04-i02.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-oxygeno-facial-3-in-1",
+    "kind": "equipment",
+    "title": "Oxygeno Facial 3 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 109,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      4
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p04-i03.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-diamond-microdermabrasion-machine",
+    "kind": "equipment",
+    "title": "Diamond Microdermabrasion Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 110,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      4
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p04-i04.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-skin-analyzer-machine",
+    "kind": "equipment",
+    "title": "Skin Analyzer Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 111,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      4
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p04-i05.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-hair-regrowth-machine",
+    "kind": "equipment",
+    "title": "Hair Regrowth Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 112,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      5
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p05-i01.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-hifu-10d-machine",
+    "kind": "equipment",
+    "title": "HIFU 10D Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 113,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      5
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p05-i04.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-portable-hifu-7d-machine",
+    "kind": "equipment",
+    "title": "Portable HIFU 7D Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 114,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      5
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p05-i02.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p05-i03.webp"
+    ],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-mnrf-micro-needling-rf-portable",
+    "kind": "equipment",
+    "title": "MNRF Micro Needling RF — Portable",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 115,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      5
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p05-i05.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-mnrf-micro-needling-rf-standing",
+    "kind": "equipment",
+    "title": "MNRF Micro Needling RF — Standing",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 116,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      5
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p05-i06.webp",
+    "gallery": [],
+    "subCategory": "beauty-facial",
+    "equipmentType": "equipment",
+    "category": "beauty-facial"
+  },
+  {
+    "id": "dc-neerevive-kit",
+    "kind": "equipment",
+    "title": "NeeRevive Kit",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 117,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      4
+    ],
+    "privateNotes": "Catalogue photographs show NeeRevive and NeeBright kits together; supplied kit contents require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p04-i06.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p04-i07.webp"
+    ],
+    "subCategory": "professional-supplies",
+    "equipmentType": "supplies",
+    "category": "professional-supplies"
+  },
+  {
+    "id": "dc-neebright-kit",
+    "kind": "equipment",
+    "title": "NeeBright Kit",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 118,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      4
+    ],
+    "privateNotes": "Catalogue photographs show NeeRevive and NeeBright kits together; supplied kit contents require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p04-i06.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p04-i07.webp"
+    ],
+    "subCategory": "professional-supplies",
+    "equipmentType": "supplies",
+    "category": "professional-supplies"
+  },
+  {
+    "id": "dc-hydra-facial-17-in-1-machine",
+    "kind": "equipment",
+    "title": "Hydra Facial 17 in 1 Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 119,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      6
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p06-i01.webp",
+    "gallery": [],
+    "subCategory": "hydra-facial",
+    "equipmentType": "equipment",
+    "category": "hydra-facial"
+  },
+  {
+    "id": "dc-hydra-facial-14-in-1-machine",
+    "kind": "equipment",
+    "title": "Hydra Facial 14 in 1 Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 120,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      6
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p06-i02.webp",
+    "gallery": [],
+    "subCategory": "hydra-facial",
+    "equipmentType": "equipment",
+    "category": "hydra-facial"
+  },
+  {
+    "id": "dc-hydra-facial-12-in-1-machine",
+    "kind": "equipment",
+    "title": "Hydra Facial 12 in 1 Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 121,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      6
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p06-i05.webp",
+    "gallery": [],
+    "subCategory": "hydra-facial",
+    "equipmentType": "equipment",
+    "category": "hydra-facial"
+  },
+  {
+    "id": "dc-hydra-facial-10-in-1-machine",
+    "kind": "equipment",
+    "title": "Hydra Facial 10 in 1 Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 122,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      6
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p06-i03.webp",
+    "gallery": [],
+    "subCategory": "hydra-facial",
+    "equipmentType": "equipment",
+    "category": "hydra-facial"
+  },
+  {
+    "id": "dc-hydra-facial-7-in-1-machine",
+    "kind": "equipment",
+    "title": "Hydra Facial 7 in 1 Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 123,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      6
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p06-i04.webp",
+    "gallery": [],
+    "subCategory": "hydra-facial",
+    "equipmentType": "equipment",
+    "category": "hydra-facial"
+  },
+  {
+    "id": "dc-digital-dermascope",
+    "kind": "equipment",
+    "title": "Digital Dermascope",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 124,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i02.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p07-i03.webp"
+    ],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-wifi-dermascope",
+    "kind": "equipment",
+    "title": "WiFi Dermascope",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 125,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i01.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-skin-hair-analyzer",
+    "kind": "equipment",
+    "title": "Skin & Hair Analyzer",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 126,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i07.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-laser-helmet",
+    "kind": "equipment",
+    "title": "Laser Helmet",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 127,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i04.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-clarol-high-frequency",
+    "kind": "equipment",
+    "title": "Clarol High Frequency",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 128,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i06.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-high-frequency",
+    "kind": "equipment",
+    "title": "High Frequency",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 129,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i05.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-hot-cold-hammer",
+    "kind": "equipment",
+    "title": "Hot & Cold Hammer",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 130,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i09.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-galvanic",
+    "kind": "equipment",
+    "title": "Galvanic",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 131,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i08.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-ultrasonic-skin-cleaner",
+    "kind": "equipment",
+    "title": "Ultrasonic Skin Cleaner",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 132,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i13.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-hydra-serum",
+    "kind": "equipment",
+    "title": "Hydra Serum",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 133,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      7
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p07-i10.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p07-i11.webp",
+      "/api/media/catalogue-2026-p07-i12.webp"
+    ],
+    "subCategory": "professional-serums",
+    "equipmentType": "supplies",
+    "category": "professional-serums",
+    "variants": [
+      {
+        "label": "AS1"
+      },
+      {
+        "label": "SA2"
+      },
+      {
+        "label": "AO3"
+      }
+    ]
+  },
+  {
+    "id": "dc-omega-7-light",
+    "kind": "equipment",
+    "title": "Omega 7 Light",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 134,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i05.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-omanle-pro-omega-7-light-with-double-mist",
+    "kind": "equipment",
+    "title": "Omanle Pro Omega 7 Light with Double Mist",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 135,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i06.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-7-led-mask-with-neck",
+    "kind": "equipment",
+    "title": "7 LED Mask with Neck",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 136,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i01.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-omega-light-led-with-hot-cold-mist-steam-pdt",
+    "kind": "equipment",
+    "title": "Omega Light LED with Hot & Cold Mist / Steam PDT",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 137,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i02.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-electric-centrifuge",
+    "kind": "equipment",
+    "title": "Electric Centrifuge",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 138,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i07.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices"
+  },
+  {
+    "id": "dc-remi-centrifuge-6-8-tube",
+    "kind": "equipment",
+    "title": "Remi Centrifuge — 6 & 8 Tube",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 139,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i08.webp",
+    "gallery": [],
+    "subCategory": "diagnostic-devices",
+    "equipmentType": "equipment",
+    "category": "diagnostic-devices",
+    "variants": [
+      {
+        "label": "6 tube"
+      },
+      {
+        "label": "8 tube"
+      }
+    ]
+  },
+  {
+    "id": "dc-prp-acd-gel-biotin-tube",
+    "kind": "equipment",
+    "title": "PRP ACD Gel Biotin Tube",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 140,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "UNPUBLISHED — Blood collection / invasive specialist supplies; advertising and professional distribution compliance not established.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i03.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-prp-acd-gel-tube",
+    "kind": "equipment",
+    "title": "PRP ACD Gel Tube",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 141,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "UNPUBLISHED — Blood collection / invasive specialist supplies; advertising and professional distribution compliance not established.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i04.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-prp-gfc-tube",
+    "kind": "equipment",
+    "title": "PRP GFC Tube",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 142,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "UNPUBLISHED — Blood collection / invasive specialist supplies; advertising and professional distribution compliance not established.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i09.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p08-i10.webp"
+    ],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-dynamic-oxygen-bubbles-kits",
+    "kind": "equipment",
+    "title": "Dynamic Oxygen Bubbles Kits",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 143,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      8
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p08-i12.webp",
+    "gallery": [],
+    "subCategory": "professional-supplies",
+    "equipmentType": "supplies",
+    "category": "professional-supplies"
+  },
+  {
+    "id": "dc-dr-pen-a11",
+    "kind": "equipment",
+    "title": "Dr. Pen A11",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 144,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i11.webp",
+    "gallery": [],
+    "subCategory": "microneedling",
+    "equipmentType": "equipment",
+    "category": "microneedling"
+  },
+  {
+    "id": "dc-dr-pen-a6s",
+    "kind": "equipment",
+    "title": "Dr. Pen A6S",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 145,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i01.webp",
+    "gallery": [],
+    "subCategory": "microneedling",
+    "equipmentType": "equipment",
+    "category": "microneedling"
+  },
+  {
+    "id": "dc-dr-pen-a6",
+    "kind": "equipment",
+    "title": "Dr. Pen A6",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 146,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i08.webp",
+    "gallery": [],
+    "subCategory": "microneedling",
+    "equipmentType": "equipment",
+    "category": "microneedling"
+  },
+  {
+    "id": "dc-mym-pen-n2",
+    "kind": "equipment",
+    "title": "MYM Pen N2",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 147,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i02.webp",
+    "gallery": [],
+    "subCategory": "microneedling",
+    "equipmentType": "equipment",
+    "category": "microneedling"
+  },
+  {
+    "id": "dc-dr-pen-n2",
+    "kind": "equipment",
+    "title": "Dr. Pen N2",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 148,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i09.webp",
+    "gallery": [],
+    "subCategory": "microneedling",
+    "equipmentType": "equipment",
+    "category": "microneedling"
+  },
+  {
+    "id": "dc-darma-pen-2-in-1",
+    "kind": "equipment",
+    "title": "Darma Pen 2 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 149,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i10.webp",
+    "gallery": [],
+    "subCategory": "microneedling",
+    "equipmentType": "equipment",
+    "category": "microneedling"
+  },
+  {
+    "id": "dc-dr-pen-a6-cartridge",
+    "kind": "equipment",
+    "title": "Dr. Pen A6 Cartridge",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 150,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "UNPUBLISHED — Invasive cartridge / needle supplies pending professional distribution review.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i07.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies",
+    "variants": [
+      {
+        "label": "12 pin"
+      },
+      {
+        "label": "36 pin"
+      },
+      {
+        "label": "Nano round"
+      }
+    ],
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-dr-pen-a6s-cartridge",
+    "kind": "equipment",
+    "title": "Dr. Pen A6S Cartridge",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 151,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "UNPUBLISHED — Invasive cartridge / needle supplies pending professional distribution review.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i04.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies",
+    "variants": [
+      {
+        "label": "16 pin"
+      },
+      {
+        "label": "Nano round"
+      }
+    ],
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-carbon-peel-gel",
+    "kind": "equipment",
+    "title": "Carbon Peel Gel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 152,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i12.webp",
+    "gallery": [],
+    "subCategory": "professional-supplies",
+    "equipmentType": "supplies",
+    "category": "professional-supplies"
+  },
+  {
+    "id": "dc-crystal-powder",
+    "kind": "equipment",
+    "title": "Crystal Powder",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 153,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i13.webp",
+    "gallery": [],
+    "subCategory": "professional-supplies",
+    "equipmentType": "supplies",
+    "category": "professional-supplies"
+  },
+  {
+    "id": "dc-pigmentation-lotion",
+    "kind": "equipment",
+    "title": "Pigmentation Lotion",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 154,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i15.webp",
+    "gallery": [],
+    "subCategory": "professional-supplies",
+    "equipmentType": "supplies",
+    "category": "professional-supplies"
+  },
+  {
+    "id": "dc-earlobe-repairing-lotion",
+    "kind": "equipment",
+    "title": "Earlobe Repairing Lotion",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 155,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      9
+    ],
+    "privateNotes": "UNPUBLISHED — Catalogue implies tissue repair; composition, product classification and claims need confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p09-i14.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-feto-cell-follicle",
+    "kind": "equipment",
+    "title": "Feto Cell Follicle",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 156,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i02.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-haircells",
+    "kind": "equipment",
+    "title": "Haircells",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 157,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i10.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-reglory-lip-fuller",
+    "kind": "equipment",
+    "title": "Reglory Lip Fuller",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 158,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i07.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-lip-star-fuller",
+    "kind": "equipment",
+    "title": "Lip Star Fuller",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 159,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i11.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-glutax-5gs",
+    "kind": "equipment",
+    "title": "Glutax 5GS",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 160,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i08.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-l-carnitene-cla",
+    "kind": "equipment",
+    "title": "L-Carnitene + CLA",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 161,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i12.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-medisco-skin-booster",
+    "kind": "equipment",
+    "title": "Medisco Skin Booster",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 162,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i03.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-collagen-platinum-forte-vit-c",
+    "kind": "equipment",
+    "title": "Collagen Platinum Forte + Vit. C",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 163,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i06.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-reglory-exo-hair-95",
+    "kind": "equipment",
+    "title": "Reglory Exo+ Hair 95%",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 164,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i04.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-nad-pdrn-booster",
+    "kind": "equipment",
+    "title": "NAD+ PDRN Booster",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 165,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i09.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-mccm-products",
+    "kind": "equipment",
+    "title": "MCCM Products",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 166,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i14.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-l-carnitine-probio-cla",
+    "kind": "equipment",
+    "title": "L-Carnitine + Probio CLA",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 167,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      10
+    ],
+    "privateNotes": "UNPUBLISHED — Listed on the INJECTION page. Identity, formulation, registration and advertising/distribution compliance require verification; no administration instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p10-i13.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-triple-wavelength-diode-laser-picosure-machine",
+    "kind": "equipment",
+    "title": "Triple Wavelength Diode Laser & Picosure Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 168,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      11
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p11-i03.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p11-i02.webp"
+    ],
+    "subCategory": "laser-equipment",
+    "equipmentType": "equipment",
+    "category": "laser-equipment"
+  },
+  {
+    "id": "dc-standing-diode-laser",
+    "kind": "equipment",
+    "title": "Standing Diode Laser",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 169,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      11
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p11-i04.webp",
+    "gallery": [],
+    "subCategory": "laser-equipment",
+    "equipmentType": "equipment",
+    "category": "laser-equipment"
+  },
+  {
+    "id": "dc-portable-diode-ipl-laser-q-switch-laser-rf",
+    "kind": "equipment",
+    "title": "Portable Diode, IPL Laser, Q-Switch Laser RF",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 170,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      11
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p11-i05.webp",
+    "gallery": [],
+    "subCategory": "laser-equipment",
+    "equipmentType": "equipment",
+    "category": "laser-equipment"
+  },
+  {
+    "id": "dc-portable-diode-laser-machine",
+    "kind": "equipment",
+    "title": "Portable Diode Laser Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 171,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      11
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p11-i06.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p11-i07.webp"
+    ],
+    "subCategory": "laser-equipment",
+    "equipmentType": "equipment",
+    "category": "laser-equipment"
+  },
+  {
+    "id": "dc-pico-second-laser",
+    "kind": "equipment",
+    "title": "Pico Second Laser",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 172,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      12
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p12-i02.webp",
+    "gallery": [],
+    "subCategory": "laser-equipment",
+    "equipmentType": "equipment",
+    "category": "laser-equipment"
+  },
+  {
+    "id": "dc-diode-with-picosure-2-in-1",
+    "kind": "equipment",
+    "title": "Diode with Picosure 2 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 173,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      12
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p12-i03.webp",
+    "gallery": [],
+    "subCategory": "laser-equipment",
+    "equipmentType": "equipment",
+    "category": "laser-equipment"
+  },
+  {
+    "id": "dc-ipl-nd-yag-laser-rf-3-in-1",
+    "kind": "equipment",
+    "title": "IPL, Nd Yag Laser & RF 3 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 174,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      12
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p12-i04.webp",
+    "gallery": [],
+    "subCategory": "laser-equipment",
+    "equipmentType": "equipment",
+    "category": "laser-equipment"
+  },
+  {
+    "id": "dc-ipl-picosure-laser-with-rf-3-in-1",
+    "kind": "equipment",
+    "title": "IPL, Picosure Laser with RF 3 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 175,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      12
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p12-i05.webp",
+    "gallery": [],
+    "subCategory": "laser-equipment",
+    "equipmentType": "equipment",
+    "category": "laser-equipment"
+  },
+  {
+    "id": "dc-co2-fractional-laser",
+    "kind": "equipment",
+    "title": "CO2 Fractional Laser",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 176,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      12
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p12-i06.webp",
+    "gallery": [],
+    "subCategory": "laser-equipment",
+    "equipmentType": "equipment",
+    "category": "laser-equipment"
+  },
+  {
+    "id": "dc-cryolipolysis-machines",
+    "kind": "equipment",
+    "title": "Cryolipolysis Machines",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 177,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      13
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p13-i12.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p13-i10.webp",
+      "/api/media/catalogue-2026-p13-i09.webp"
+    ],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body"
+  },
+  {
+    "id": "dc-u-lipo-cavitation-with-laser-pad-6-in-1",
+    "kind": "equipment",
+    "title": "U Lipo Cavitation with Laser Pad 6 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 178,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      13
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p13-i02.webp",
+    "gallery": [],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body"
+  },
+  {
+    "id": "dc-u-lipo-cavitation-5-in-1",
+    "kind": "equipment",
+    "title": "U Lipo Cavitation 5 in 1",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 179,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      13
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p13-i03.webp",
+    "gallery": [],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body"
+  },
+  {
+    "id": "dc-heating-blanket",
+    "kind": "equipment",
+    "title": "Heating Blanket",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 180,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      13
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p13-i14.webp",
+    "gallery": [],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body"
+  },
+  {
+    "id": "dc-ecg-gel",
+    "kind": "equipment",
+    "title": "ECG Gel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 181,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      13
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p13-i13.webp",
+    "gallery": [],
+    "subCategory": "professional-supplies",
+    "equipmentType": "supplies",
+    "category": "professional-supplies",
+    "size": "5 kg"
+  },
+  {
+    "id": "dc-bmi-machines",
+    "kind": "equipment",
+    "title": "BMI Machines",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 182,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      14
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p14-i04.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p14-i03.webp"
+    ],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body"
+  },
+  {
+    "id": "dc-multifunctional-body-slim-breast-care-system",
+    "kind": "equipment",
+    "title": "Multifunctional Body Slim & Breast Care System",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 183,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      14
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p14-i05.webp",
+    "gallery": [],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body"
+  },
+  {
+    "id": "dc-12-channel-body-shaper",
+    "kind": "equipment",
+    "title": "12 Channel Body Shaper",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 184,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      14
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p14-i06.webp",
+    "gallery": [],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body"
+  },
+  {
+    "id": "dc-cellulite-deep-heat-therapy",
+    "kind": "equipment",
+    "title": "Cellulite Deep Heat Therapy",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 185,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      14
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p14-i08.webp",
+    "gallery": [],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body"
+  },
+  {
+    "id": "dc-g5-massager",
+    "kind": "equipment",
+    "title": "G5 Massager",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 186,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      14
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p14-i07.webp",
+    "gallery": [],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body"
+  },
+  {
+    "id": "dc-g10-massager",
+    "kind": "equipment",
+    "title": "G10 Massager",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 187,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      14
+    ],
+    "privateNotes": "UNPUBLISHED — Catalogue caption says G10 while the photographed machine label appears G5. Model identity requires confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p14-i09.webp",
+    "gallery": [],
+    "subCategory": "slimming-body",
+    "equipmentType": "equipment",
+    "category": "slimming-body",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-manual-darma-bed",
+    "kind": "equipment",
+    "title": "Manual Darma Bed",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 188,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      15
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p15-i06.webp",
+    "gallery": [],
+    "subCategory": "clinic-furniture",
+    "equipmentType": "equipment",
+    "category": "clinic-furniture"
+  },
+  {
+    "id": "dc-hydraulic-darma-bed",
+    "kind": "equipment",
+    "title": "Hydraulic Darma Bed",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 189,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      15
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p15-i05.webp",
+    "gallery": [],
+    "subCategory": "clinic-furniture",
+    "equipmentType": "equipment",
+    "category": "clinic-furniture"
+  },
+  {
+    "id": "dc-electric-darma-bed",
+    "kind": "equipment",
+    "title": "Electric Darma Bed",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 190,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      15
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p15-i04.webp",
+    "gallery": [],
+    "subCategory": "clinic-furniture",
+    "equipmentType": "equipment",
+    "category": "clinic-furniture"
+  },
+  {
+    "id": "dc-heavy-duty-metal-trolley",
+    "kind": "equipment",
+    "title": "Heavy Duty Metal Trolley",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 191,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      15
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p15-i08.webp",
+    "gallery": [],
+    "subCategory": "clinic-furniture",
+    "equipmentType": "equipment",
+    "category": "clinic-furniture"
+  },
+  {
+    "id": "dc-z-trolley",
+    "kind": "equipment",
+    "title": "Z Trolley",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 192,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      15
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p15-i11.webp",
+    "gallery": [],
+    "subCategory": "clinic-furniture",
+    "equipmentType": "equipment",
+    "category": "clinic-furniture"
+  },
+  {
+    "id": "dc-darma-sitting",
+    "kind": "equipment",
+    "title": "Darma Sitting",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 193,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      15
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p15-i07.webp",
+    "gallery": [],
+    "subCategory": "clinic-furniture",
+    "equipmentType": "equipment",
+    "category": "clinic-furniture"
+  },
+  {
+    "id": "dc-glass-trolley",
+    "kind": "equipment",
+    "title": "Glass Trolley",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 194,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      15
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p15-i10.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p15-i09.webp"
+    ],
+    "subCategory": "clinic-furniture",
+    "equipmentType": "equipment",
+    "category": "clinic-furniture",
+    "variants": [
+      {
+        "label": "Black — catalogue photograph"
+      },
+      {
+        "label": "White — catalogue photograph"
+      }
+    ]
+  },
+  {
+    "id": "dc-hyania-serum-hyaluronic-niacinamide",
+    "kind": "products",
+    "title": "Hyania Serum — Hyaluronic + Niacinamide",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 195,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      16
+    ],
+    "privateNotes": "Catalogue marketing concerns hydration and skin appearance. Full INCI, concentrations, directions and current MRP are unconfirmed. Package MRP transcribed as catalogue reference only, not verified current selling price. Original brochure marketing headings: Deep Hydration; Brightens Skin Tone; Strengthens Skin Barrier; Fights Acne & Redness; Anti-Ageing Care.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p16-i02.webp",
+    "gallery": [],
+    "catalogCategory": "serums",
+    "category": "SERUMS",
+    "size": "30 ml",
+    "details": {
+      "size": "30 ml",
+      "ingredients": "Packaging highlights: Glycerin; Niacinamide; Allantoin; Hyaluronic Acid. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "30 ml",
+        "size": "30 ml",
+        "catalogueMrp": 1499,
+        "currency": "INR"
+      }
+    ],
+    "body": "Company catalogue marketing highlights: Hydration; brighter-looking tone; skin-barrier support; smoother-looking skin. These are manufacturer statements, not independently verified clinical results. Request the complete current label and product information before choosing a product."
+  },
+  {
+    "id": "dc-de-pigment-serum",
+    "kind": "products",
+    "title": "De-Pigment Serum",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 196,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      16
+    ],
+    "privateNotes": "Package markets pigmentation reduction. Full INCI, concentrations, directions and clinical efficacy are unverified; do not present as established medical benefit. Package MRP transcribed as catalogue reference only, not verified current selling price. Original brochure marketing headings: Reduces stubborn pigmentation; Fades dark spots and melasma; Evens out skin tone; Brightens dull skin; Strengthens skin barrier; Hydrates and nourishes skin; Suitable for all skin types.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p16-i07.webp",
+    "gallery": [],
+    "catalogCategory": "serums",
+    "category": "SERUMS",
+    "size": "30 ml",
+    "details": {
+      "size": "30 ml",
+      "ingredients": "Packaging highlights: Ceramide; Peptide; Tranexamic Acid; Glycolic Acid; Niacinamide. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "30 ml",
+        "size": "30 ml",
+        "catalogueMrp": 1999,
+        "currency": "INR"
+      }
+    ],
+    "body": "Company catalogue marketing highlights: More even-looking tone; brighter-looking skin; hydration and skin-barrier support. These are manufacturer statements, not independently verified clinical results. Request the complete current label and product information before choosing a product."
+  },
+  {
+    "id": "dc-retinol-serum",
+    "kind": "products",
+    "title": "Retinol Serum",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 197,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      16
+    ],
+    "privateNotes": "Catalogue markets anti-ageing appearance. Retinol concentration, full INCI, directions and current MRP unconfirmed. Package MRP transcribed as catalogue reference only, not verified current selling price. Original brochure marketing headings: Reduces Fine Lines & Wrinkles; Fades Scars & Dark Spots; Minimizes Open Pores; Hydrates & Nourishes; Promotes Skin Renewal; Anti-Ageing Care.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p16-i03.webp",
+    "gallery": [],
+    "catalogCategory": "serums",
+    "category": "SERUMS",
+    "size": "30 ml",
+    "details": {
+      "size": "30 ml",
+      "ingredients": "Packaging highlights: Retinol; Collagen; Punica Granatum Extract. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "30 ml",
+        "size": "30 ml",
+        "catalogueMrp": 1999,
+        "currency": "INR"
+      }
+    ],
+    "body": "Company catalogue marketing highlights: Appearance of fine lines, uneven tone and visible pores; hydration. These are manufacturer statements, not independently verified clinical results. Request the complete current label and product information before choosing a product."
+  },
+  {
+    "id": "dc-glycolic-peel",
+    "kind": "equipment",
+    "title": "Glycolic Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 198,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17,
+      18
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-glycolic-composite.webp",
+    "gallery": [],
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "10%",
+        "strength": "10%",
+        "size": "50 ml",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      },
+      {
+        "label": "20%",
+        "strength": "20%",
+        "size": "50 ml",
+        "catalogueMrp": 4400,
+        "currency": "INR"
+      },
+      {
+        "label": "30%",
+        "strength": "30%",
+        "size": "50 ml",
+        "catalogueMrp": 4800,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-salicylic-peel",
+    "kind": "equipment",
+    "title": "Salicylic Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 199,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17,
+      18
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p18-i02.webp",
+    "gallery": [],
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "10%",
+        "strength": "10%",
+        "size": "50 ml",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      },
+      {
+        "label": "20%",
+        "strength": "20%",
+        "size": "50 ml",
+        "catalogueMrp": 4400,
+        "currency": "INR"
+      },
+      {
+        "label": "30%",
+        "strength": "30%",
+        "size": "50 ml",
+        "catalogueMrp": 4800,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-lactic-peel",
+    "kind": "equipment",
+    "title": "Lactic Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 200,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17,
+      18
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p18-i10.webp",
+    "gallery": [],
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "10%",
+        "strength": "10%",
+        "size": "50 ml",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      },
+      {
+        "label": "20%",
+        "strength": "20%",
+        "size": "50 ml",
+        "catalogueMrp": 4400,
+        "currency": "INR"
+      },
+      {
+        "label": "30%",
+        "strength": "30%",
+        "size": "50 ml",
+        "catalogueMrp": 4800,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-yellow-peel",
+    "kind": "equipment",
+    "title": "Yellow Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 201,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 6000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-kojic-peel",
+    "kind": "equipment",
+    "title": "Kojic Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 202,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 10000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-renew-peel",
+    "kind": "equipment",
+    "title": "Renew Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 203,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 10000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-tca-peel",
+    "kind": "equipment",
+    "title": "TCA Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 204,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17,
+      18
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p18-i03.webp",
+    "gallery": [],
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "10%",
+        "strength": "10%",
+        "size": "50 ml",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      },
+      {
+        "label": "20%",
+        "strength": "20%",
+        "size": "50 ml",
+        "catalogueMrp": 4400,
+        "currency": "INR"
+      },
+      {
+        "label": "30%",
+        "strength": "30%",
+        "size": "50 ml",
+        "catalogueMrp": 4800,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-bio-peel",
+    "kind": "equipment",
+    "title": "Bio Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 205,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "100 gm",
+    "variants": [
+      {
+        "label": "100 gm",
+        "size": "100 gm",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-aha-peel",
+    "kind": "equipment",
+    "title": "AHA Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 206,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-jessner-s-peel",
+    "kind": "equipment",
+    "title": "Jessner’s Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 207,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-neutralizer",
+    "kind": "equipment",
+    "title": "Neutralizer",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 208,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17,
+      18
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p18-i07.webp",
+    "gallery": [],
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-pst-peel",
+    "kind": "equipment",
+    "title": "PST Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 209,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 6000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-aqua-rose-ointment",
+    "kind": "equipment",
+    "title": "Aqua Rose Ointment",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 210,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "UNPUBLISHED — Medicinal, caustic or medical-use classification requires review. Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 gm",
+    "variants": [
+      {
+        "label": "50 gm",
+        "size": "50 gm",
+        "catalogueMrp": 5000,
+        "currency": "INR"
+      }
+    ],
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-retino-a-lotion",
+    "kind": "equipment",
+    "title": "Retino A Lotion",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 211,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "UNPUBLISHED — Medicinal, caustic or medical-use classification requires review. Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      }
+    ],
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-koh-solution",
+    "kind": "equipment",
+    "title": "KOH Solution",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 212,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "UNPUBLISHED — Medicinal, caustic or medical-use classification requires review. Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 4000,
+        "currency": "INR"
+      }
+    ],
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-zinc-paste",
+    "kind": "equipment",
+    "title": "Zinc Paste",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 213,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "UNPUBLISHED — Medicinal, caustic or medical-use classification requires review. Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 gm",
+    "variants": [
+      {
+        "label": "50 gm",
+        "size": "50 gm",
+        "catalogueMrp": 5000,
+        "currency": "INR"
+      }
+    ],
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-minoxidil-solution",
+    "kind": "equipment",
+    "title": "Minoxidil Solution",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 214,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "UNPUBLISHED — Medicinal, caustic or medical-use classification requires review. Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "60 ml",
+    "variants": [
+      {
+        "label": "60 ml",
+        "size": "60 ml",
+        "catalogueMrp": 5000,
+        "currency": "INR"
+      }
+    ],
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-enzyme-powder-peel",
+    "kind": "equipment",
+    "title": "Enzyme Powder Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 215,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 gm",
+    "variants": [
+      {
+        "label": "50 gm",
+        "size": "50 gm",
+        "catalogueMrp": 2000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-corn-wart-peel",
+    "kind": "equipment",
+    "title": "Corn & Wart Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 216,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "UNPUBLISHED — Medicinal, caustic or medical-use classification requires review. Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "25 ml",
+    "variants": [
+      {
+        "label": "25 ml",
+        "size": "25 ml",
+        "catalogueMrp": 2500,
+        "currency": "INR"
+      }
+    ],
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-bollywood-peel",
+    "kind": "equipment",
+    "title": "Bollywood Peel",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 217,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      17
+    ],
+    "privateNotes": "Exact MRP copied from page 17, not confirmed as current public pricing. Professional-use reference only. Catalogue bottle photograph may illustrate 10% variant; other strengths not pictured.",
+    "coverFit": "contain",
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml",
+    "variants": [
+      {
+        "label": "50 ml",
+        "size": "50 ml",
+        "catalogueMrp": 6000,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-hollywood-peel-solution",
+    "kind": "equipment",
+    "title": "Hollywood Peel Solution",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 218,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      18,
+      20
+    ],
+    "privateNotes": "Repeated on Daily Care page 20. Consolidated once under professional chemical supplies; no home-use directions or outcomes claimed.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p18-i14.webp",
+    "gallery": [],
+    "subCategory": "chemical-peels",
+    "equipmentType": "supplies",
+    "category": "chemical-peels",
+    "size": "50 ml"
+  },
+  {
+    "id": "dc-glowence-facewash-skin-radiance",
+    "kind": "products",
+    "title": "Glowence Facewash Skin Radiance",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 219,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      19
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p19-i08.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "100 ml",
+    "details": {
+      "size": "100 ml",
+      "ingredients": "Packaging highlights: Vitamin C; Kojic Acid; Kiwi extract; Glycerin; Niacinamide extract; Aloe vera extract. This is not a complete ingredient / INCI list; request the current full label."
+    }
+  },
+  {
+    "id": "dc-acnevaa-acne-control-foaming-facewash",
+    "kind": "products",
+    "title": "Acnevaa Acne Control Foaming Facewash",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 220,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      19
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p19-i10.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "100 ml",
+    "details": {
+      "size": "100 ml",
+      "ingredients": "Packaging highlights: 2% Salicylic Acid; 2% Niacinamide; Rice water; Glycerin; Vitamin E; Aloe vera extract. This is not a complete ingredient / INCI list; request the current full label."
+    }
+  },
+  {
+    "id": "dc-sun-bf-sunscreen-with-moisturizer",
+    "kind": "products",
+    "title": "Sun BF Sunscreen with Moisturizer",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 221,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      19
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p19-i20.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "100 ml",
+    "details": {
+      "size": "100 ml",
+      "ingredients": "Packaging highlights: Vitamin E; Zinc Oxide; Cucumber extract; Glycerin; Vitamin C. This is not a complete ingredient / INCI list; request the current full label."
+    }
+  },
+  {
+    "id": "dc-kojic-d-cleanser",
+    "kind": "products",
+    "title": "Kojic-D-Cleanser",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 222,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      19
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p19-i13.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "200 gm",
+    "details": {
+      "size": "200 gm",
+      "ingredients": "Packaging highlights: Butyrospermum Parkii; Kojic. This is not a complete ingredient / INCI list; request the current full label."
+    }
+  },
+  {
+    "id": "dc-anti-pigment-cream",
+    "kind": "products",
+    "title": "Anti Pigment Cream",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 223,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      19
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation. Package MRP transcribed as catalogue reference only, not verified current selling price.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p19-i03.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "15 gm",
+    "details": {
+      "size": "15 gm",
+      "ingredients": "Packaging highlights: Alpha Arbutin; Kojic; Lactic; Niacinamide; Tranexamic. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "15 gm",
+        "size": "15 gm",
+        "catalogueMrp": 1499,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-skin-lightening-cream",
+    "kind": "products",
+    "title": "Skin Lightening Cream",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 224,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      19
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation. Package MRP transcribed as catalogue reference only, not verified current selling price.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p19-i01.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "15 gm",
+    "details": {
+      "size": "15 gm",
+      "ingredients": "Packaging highlights: Kojic Acid Dipalmitate; Vitamin C; Hyaluronic Acid. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "15 gm",
+        "size": "15 gm",
+        "catalogueMrp": 1199,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-k-glass-skin",
+    "kind": "products",
+    "title": "K-Glass Skin",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 225,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      19
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation. Package MRP transcribed as catalogue reference only, not verified current selling price.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p19-i18.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "15 gm",
+    "details": {
+      "size": "15 gm"
+    },
+    "variants": [
+      {
+        "label": "15 gm",
+        "size": "15 gm",
+        "catalogueMrp": 1199,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-anti-wrinkle-cream",
+    "kind": "products",
+    "title": "Anti Wrinkle Cream",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 226,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      19
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation. Package MRP transcribed as catalogue reference only, not verified current selling price.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p19-i15.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p19-i16.webp"
+    ],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "15 gm",
+    "details": {
+      "size": "15 gm",
+      "ingredients": "Packaging highlights: Retinol; Peptide; Collagen. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "15 gm",
+        "size": "15 gm",
+        "catalogueMrp": 1299,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-eye-gel",
+    "kind": "products",
+    "title": "Eye Gel",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 227,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      20
+    ],
+    "privateNotes": "Catalogue product identity only. Complete ingredients, directions, suitability, efficacy and current price require confirmation. Package MRP transcribed as catalogue reference only, not verified current selling price.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p20-i01.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "15 gm",
+    "details": {
+      "size": "15 gm",
+      "ingredients": "Packaging highlights: Caffeine; Vitamin C; Hyaluronic Acid; Peptide; Aloe Vera. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "15 gm",
+        "size": "15 gm",
+        "catalogueMrp": 1499,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-acne-gel",
+    "kind": "products",
+    "title": "Acne Gel",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 228,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      20
+    ],
+    "privateNotes": "Catalogue product identity only. Complete ingredients, directions, suitability, efficacy and current price require confirmation. Package MRP transcribed as catalogue reference only, not verified current selling price.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p20-i05.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "15 gm",
+    "details": {
+      "size": "15 gm",
+      "ingredients": "Packaging highlights: Glycerin; Salicylic Acid; Glycolic Acid. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "15 gm",
+        "size": "15 gm",
+        "catalogueMrp": 699,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-cyst-gel",
+    "kind": "products",
+    "title": "Cyst Gel",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 229,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      20
+    ],
+    "privateNotes": "Catalogue product identity only. Complete ingredients, directions, suitability, efficacy and current price require confirmation. Package MRP transcribed as catalogue reference only, not verified current selling price.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p20-i08.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "15 gm",
+    "details": {
+      "size": "15 gm",
+      "ingredients": "Packaging highlights: Benzoic; Allantoin; Niacinamide. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "15 gm",
+        "size": "15 gm",
+        "catalogueMrp": 799,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-areginine-essence-peptide-regenerating-mask",
+    "kind": "products",
+    "title": "Areginine Essence Peptide Regenerating Mask",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 230,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      20
+    ],
+    "privateNotes": "Packaging spelling AREGININE preserved; brochure and requested spelling differ. Package MRP transcribed as catalogue reference only, not verified current selling price.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p20-i09.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "25 ml",
+    "details": {
+      "size": "25 ml",
+      "ingredients": "Packaging highlights: Niacinamide; Collagen; Peptides. This is not a complete ingredient / INCI list; request the current full label."
+    },
+    "variants": [
+      {
+        "label": "25 ml",
+        "size": "25 ml",
+        "catalogueMrp": 299,
+        "currency": "INR"
+      }
+    ]
+  },
+  {
+    "id": "dc-hair-oil",
+    "kind": "products",
+    "title": "Hair Oil",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 231,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      20
+    ],
+    "privateNotes": "Catalogue product identity only. Complete ingredients, directions, suitability, efficacy and current price require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p20-i11.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE"
+  },
+  {
+    "id": "dc-dander-dandruff-hairfall-solution",
+    "kind": "products",
+    "title": "Dander — Dandruff & Hairfall Solution",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 232,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      20
+    ],
+    "privateNotes": "Catalogue product identity only. Complete ingredients, directions, suitability, efficacy and current price require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p20-i12.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE"
+  },
+  {
+    "id": "dc-anagen",
+    "kind": "products",
+    "title": "Anagen",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": false,
+    "order": 233,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      20
+    ],
+    "privateNotes": "UNPUBLISHED — Composition and medicinal/cosmetic classification require confirmation before publication.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p20-i15.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "50 ml",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-bio-protein-treatment-hair-masq",
+    "kind": "products",
+    "title": "Bio-Protein Treatment Hair Masq",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": true,
+    "order": 234,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      20
+    ],
+    "privateNotes": "Catalogue product identity only. Complete ingredients, directions, suitability, efficacy and current price require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p20-i20.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "200 gm",
+    "details": {
+      "size": "200 gm",
+      "ingredients": "Packaging highlights: Lactic Acid; Biotin; Protein; Glycerine. This is not a complete ingredient / INCI list; request the current full label."
+    }
+  },
+  {
+    "id": "dc-k-zole-shampoo",
+    "kind": "products",
+    "title": "K-Zole Shampoo",
+    "description": "From the DC COSMO CLINIC personal-care catalogue. Product details and availability are available on enquiry.",
+    "published": false,
+    "order": 235,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      20
+    ],
+    "privateNotes": "UNPUBLISHED — Composition and medicinal/cosmetic classification require confirmation before publication.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p20-i21.webp",
+    "gallery": [],
+    "catalogCategory": "daily-care",
+    "category": "DAILY CARE",
+    "size": "100 ml",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-charmer-princess-machine",
+    "kind": "equipment",
+    "title": "Charmer Princess Machine",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 236,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      21
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p21-i01.webp",
+    "gallery": [],
+    "subCategory": "pmu-equipment",
+    "equipmentType": "equipment",
+    "category": "pmu-equipment"
+  },
+  {
+    "id": "dc-charmant-pen",
+    "kind": "equipment",
+    "title": "Charmant Pen",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 237,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      21
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p21-i03.webp",
+    "gallery": [],
+    "subCategory": "pmu-equipment",
+    "equipmentType": "equipment",
+    "category": "pmu-equipment"
+  },
+  {
+    "id": "dc-charmer-pen-cartridge",
+    "kind": "equipment",
+    "title": "Charmer Pen Cartridge",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 238,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      21
+    ],
+    "privateNotes": "UNPUBLISHED — Invasive needle / cartridge supply pending distribution compliance review.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p21-i04.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-bb-glow-kit",
+    "kind": "equipment",
+    "title": "BB Glow Kit",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 239,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      21
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p21-i07.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-j-cain-numbing-cream-79-9-500-g",
+    "kind": "equipment",
+    "title": "J-Cain Numbing Cream 79.9% — 500 g",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 240,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      21
+    ],
+    "privateNotes": "UNPUBLISHED — High-strength numbing preparation. Percentages reproduce catalogue labels, not validated concentration or dose. Composition, registration and public advertising compliance unestablished.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p21-i09.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-j-cain-numbing-cream-29-9-500-g",
+    "kind": "equipment",
+    "title": "J-Cain Numbing Cream 29.9% — 500 g",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 241,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      21
+    ],
+    "privateNotes": "UNPUBLISHED — High-strength numbing preparation. Percentages reproduce catalogue labels, not validated concentration or dose. Composition, registration and public advertising compliance unestablished.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p21-i05.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-tktx-numbing-cream-40",
+    "kind": "equipment",
+    "title": "TKTX Numbing Cream 40%",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 242,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      21
+    ],
+    "privateNotes": "UNPUBLISHED — High-strength numbing preparation. Percentages reproduce catalogue labels, not validated concentration or dose. Composition, registration and public advertising compliance unestablished.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p21-i06.webp",
+    "gallery": [],
+    "subCategory": "regulated-reference",
+    "equipmentType": "supplies",
+    "category": "regulated-reference",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-green-soap",
+    "kind": "equipment",
+    "title": "Green Soap",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 243,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      21
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p21-i08.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-microblading-compass-ruler",
+    "kind": "equipment",
+    "title": "Microblading Compass Ruler",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 244,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i01.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-eyebrow-tattoo-measuring-caliper",
+    "kind": "equipment",
+    "title": "Eyebrow Tattoo Measuring Caliper",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 245,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i02.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-eyebrow-head-ruler",
+    "kind": "equipment",
+    "title": "Eyebrow Head Ruler",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 246,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i05.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-pigment-ring-cup",
+    "kind": "equipment",
+    "title": "Pigment Ring Cup",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 247,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i03.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-eyebrow-practice-sheet",
+    "kind": "equipment",
+    "title": "Eyebrow Practice Sheet",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 248,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i04.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-lip-practice-sheet",
+    "kind": "equipment",
+    "title": "Lip Practice Sheet",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 249,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i13.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-surgical-marking-white-pen",
+    "kind": "equipment",
+    "title": "Surgical Marking White Pen",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 250,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i07.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-microblading-pen",
+    "kind": "equipment",
+    "title": "Microblading Pen",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 251,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i08.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-mapping-string-thread",
+    "kind": "equipment",
+    "title": "Mapping String Thread",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 252,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "Catalogue source only; complete specifications, availability and current pricing require confirmation.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i11.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies"
+  },
+  {
+    "id": "dc-microblading-blade",
+    "kind": "equipment",
+    "title": "Microblading Blade",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": false,
+    "order": 253,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      22
+    ],
+    "privateNotes": "UNPUBLISHED — Invasive blade / sterile supply pending distribution compliance review.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p22-i12.webp",
+    "gallery": [],
+    "subCategory": "pmu-supplies",
+    "equipmentType": "supplies",
+    "category": "pmu-supplies",
+    "reviewStatus": "Pending regulatory or product identity review"
+  },
+  {
+    "id": "dc-goochie-paste-pigment",
+    "kind": "equipment",
+    "title": "Goochie Paste Pigment",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 254,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      23
+    ],
+    "privateNotes": "Professional PMU pigment catalogue reference; composition, suitability, current shade availability and compliance documents require confirmation. No application instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p23-i01.webp",
+    "gallery": [],
+    "subCategory": "pmu-pigments",
+    "equipmentType": "supplies",
+    "category": "pmu-pigments",
+    "variants": [
+      {
+        "label": "Black Coffee"
+      },
+      {
+        "label": "Dark Coffee"
+      },
+      {
+        "label": "Brown Coffee"
+      }
+    ]
+  },
+  {
+    "id": "dc-pure-micropigment",
+    "kind": "equipment",
+    "title": "PURE Micropigment",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 255,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      23
+    ],
+    "privateNotes": "Professional PMU pigment catalogue reference; composition, suitability, current shade availability and compliance documents require confirmation. No application instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p23-i02.webp",
+    "gallery": [],
+    "subCategory": "pmu-pigments",
+    "equipmentType": "supplies",
+    "category": "pmu-pigments",
+    "variants": [
+      {
+        "label": "Jet Black"
+      },
+      {
+        "label": "Chicago Red"
+      },
+      {
+        "label": "Toffee"
+      }
+    ]
+  },
+  {
+    "id": "dc-perma-blend-pigments",
+    "kind": "equipment",
+    "title": "Perma Blend Pigments",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 256,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      23
+    ],
+    "privateNotes": "Professional PMU pigment catalogue reference; composition, suitability, current shade availability and compliance documents require confirmation. No application instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p23-i03.webp",
+    "gallery": [],
+    "subCategory": "pmu-pigments",
+    "equipmentType": "supplies",
+    "category": "pmu-pigments"
+  },
+  {
+    "id": "dc-evenflo-neutralizer-pigments",
+    "kind": "equipment",
+    "title": "Evenflo Neutralizer Pigments",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 257,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      23
+    ],
+    "privateNotes": "Professional PMU pigment catalogue reference; composition, suitability, current shade availability and compliance documents require confirmation. No application instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p23-i05.webp",
+    "gallery": [],
+    "subCategory": "pmu-pigments",
+    "equipmentType": "supplies",
+    "category": "pmu-pigments",
+    "variants": [
+      {
+        "label": "Straight Neutralizer"
+      },
+      {
+        "label": "Illume"
+      }
+    ]
+  },
+  {
+    "id": "dc-goochie-pigment",
+    "kind": "equipment",
+    "title": "Goochie Pigment",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 258,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      23
+    ],
+    "privateNotes": "Professional PMU pigment catalogue reference; composition, suitability, current shade availability and compliance documents require confirmation. No application instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p23-i08.webp",
+    "gallery": [],
+    "subCategory": "pmu-pigments",
+    "equipmentType": "supplies",
+    "category": "pmu-pigments",
+    "variants": [
+      {
+        "label": "211 Apricot Coffee"
+      },
+      {
+        "label": "212 Deep Coffee"
+      },
+      {
+        "label": "213 Green Coffee"
+      },
+      {
+        "label": "214 Orange Coffee"
+      },
+      {
+        "label": "215 Dark Coffee"
+      },
+      {
+        "label": "216 Grey Coffee"
+      }
+    ]
+  },
+  {
+    "id": "dc-biotouch-pigments",
+    "kind": "equipment",
+    "title": "BioTouch Pigments",
+    "description": "Professional catalogue item. Detailed specifications and availability are available on enquiry.",
+    "published": true,
+    "order": 259,
+    "catalogueSource": "DC Cosmo Catalogue · 24-page company reference",
+    "cataloguePages": [
+      23
+    ],
+    "privateNotes": "Professional PMU pigment catalogue reference; composition, suitability, current shade availability and compliance documents require confirmation. No application instructions.",
+    "coverFit": "contain",
+    "image": "/api/media/catalogue-2026-p23-i06.webp",
+    "gallery": [
+      "/api/media/catalogue-2026-p23-i04.webp"
+    ],
+    "subCategory": "pmu-pigments",
+    "equipmentType": "supplies",
+    "category": "pmu-pigments"
+  }
+]

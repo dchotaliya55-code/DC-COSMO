@@ -1,0 +1,23 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {entrySchema} from '../app/admin-schema.ts';
+import {presentationDefaults,upgradeBanner} from '../app/presentation-defaults.ts';
+import {mergeContent} from '../app/content-merge.ts';
+import {filterCatalogue} from '../app/catalog.ts';
+import {contrastColor} from '../app/announcement-style.ts';
+import type {Entry} from '../app/content.ts';
+test('presentation defaults and owner edits validate without altering existing records',()=>{for(const x of presentationDefaults)assert(entrySchema.safeParse(x).success,x.id);const c=presentationDefaults.find(x=>x.kind==='category')!;const edited=entrySchema.parse({...c,title:'Owner label',image:'/api/media/new.webp',focalX:71,coverFit:'cover'});const rows=[{id:c.id,data:JSON.stringify(edited)}];assert.equal(mergeContent(presentationDefaults,rows).find(x=>x.id===c.id)?.image,'/api/media/new.webp');assert.equal(mergeContent(presentationDefaults,[{id:c.id,data:JSON.stringify({...edited,published:false})}]).some(x=>x.id===c.id),false);assert.equal(mergeContent(presentationDefaults,rows,true).find(x=>x.id===c.id)?.title,'Owner label')});
+test('category counts respond to publication and moves and never include drafts',()=>{const record:Entry={id:'real',kind:'products',title:'Real product',description:'',published:true,catalogCategory:'serums'};const all=[record,{...record,id:'private',published:false}];assert.equal(filterCatalogue(all,'products','serums').length,1);assert.equal(filterCatalogue(all.map(x=>({...x,published:false})),'products','serums').length,0);assert.equal(filterCatalogue([{...record,catalogCategory:'daily-care'}],'products','serums').length,0);assert.equal(filterCatalogue([{...record,catalogCategory:'daily-care'}],'products','daily-care').length,1)});
+test('fictional samples remain intact for owner while safety cautions and entered facts remain public',()=>{const fake:Entry={id:'dew',kind:'products',title:'Demo',description:'Sample concept',published:true,details:{price:'200000'}};const real:Entry={id:'skin-ritual',kind:'treatments',title:'Care',description:'Suitability must be discussed with a qualified clinician.',published:true,details:{price:'20000',duration:'Details to be confirmed by the clinic.'}};const rows=[fake,real].map(x=>({id:x.id,data:JSON.stringify(x)}));assert.equal(mergeContent([],rows,true)[0].details?.price,'200000');const pub=mergeContent([],rows);assert.equal(pub.length,1);assert.equal(pub[0].details?.price,'20000');assert.equal(pub[0].details?.duration,undefined);assert.match(pub[0].description,/qualified clinician/)});
+test('campaign upgrades preserve source and do not replace owner-edited version-two content',()=>{const old:Entry={id:'old',kind:'settings',title:'section 3 test',description:'old',image:'/images/old.jpg',published:true};const upgraded=upgradeBanner(old,0);assert.equal(old.image,'/images/old.jpg');assert(upgraded.privateNotes?.includes('/images/old.jpg'));assert.equal(upgraded.bannerVersion,2);const saved={...upgraded,title:'Owner campaign',image:'/api/media/owner.webp'};assert.deepEqual(upgradeBanner(saved,1),saved)});
+test('announcement colours reject CSS injection and automatically resolve unreadable contrast',()=>{const base=presentationDefaults.find(x=>x.kind==='announcement')!;assert.equal(entrySchema.safeParse({...base,backgroundColor:'url(javascript:bad)'}).success,false);assert.equal(entrySchema.safeParse({...base,announcementBold:true,announcementItalic:true,textColor:'#ffffff'}).success,true);assert.equal(contrastColor('#ffffff','#ffffff'),'#182b28');assert.equal(contrastColor('#155b46','#ffffff'),'#ffffff')});
+
+test('prepared laser artwork gains an editable overlay mode without changing copy, assets or destination',async()=>{
+ const {correctPreparedBanner}=await import('../app/presentation-defaults.ts');
+ const entry={id:'51e42b88-6713-4cfc-bfac-60ec0fc6d6a2',kind:'settings',title:'Advanced laser systems for modern clinics.',description:'Original owner description',published:true,image:'/api/media/desktop.png',mobileImage:'/api/media/mobile.png',link:'/equipment/laser',bannerLayout:'split',bannerFit:'cover',autoRotate:true} as Entry;
+ const corrected=entrySchema.parse(correctPreparedBanner(entry));
+ assert.equal(corrected.bannerLayout,'overlay');assert.equal(corrected.bannerFit,'contain');
+ for(const key of ['title','description','image','mobileImage','link','published','autoRotate'] as const)assert.equal(corrected[key],entry[key]);
+ assert.equal(correctPreparedBanner({...corrected,bannerLayout:'split'}).bannerLayout,'split','subsequent owner layout choices persist');
+ assert.deepEqual(correctPreparedBanner({...entry,id:'unrelated'}),{...entry,id:'unrelated'});
+});

@@ -1,0 +1,27 @@
+.public-site .cms-hero.banner-system{width:min(100%,1840px);padding:24px clamp(20px,4.5vw,80px) 0;margin:auto;background:white;touch-action:pan-y}
+.public-site .cms-hero.banner-system .banner-stage{position:relative;border:0;border-radius:28px;overflow:hidden;background:transparent}
+.public-site .banner-system .hero-slides{position:relative;display:block;aspect-ratio:1920/750;overflow:hidden}
+.public-site .cms-hero.banner-system .banner-frame{position:absolute;inset:0;display:block;grid-area:auto;min-height:0;width:100%;height:100%;margin:0;padding:0;transform:none;overflow:hidden;background:var(--banner-base);border-radius:0;transition:opacity .4s ease,visibility .4s;opacity:0;visibility:hidden}
+.public-site .banner-system .banner-frame.current{opacity:1;visibility:visible;pointer-events:auto}
+.banner-art{position:absolute;inset:0;display:block;pointer-events:none}.banner-art img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;animation:none!important}
+.public-site .banner-system .banner-copy{position:absolute;inset:0 auto 0 0;width:52%;padding:clamp(28px,3.5vw,64px) clamp(44px,4vw,76px) clamp(20px,3vw,56px) clamp(76px,6vw,112px);display:flex;flex-direction:column;justify-content:center;align-items:start;color:#172b35;overflow:auto;scrollbar-width:thin}
+.public-site .banner-system .banner-label{font-size:clamp(11px,.85vw,14px);font-weight:750;letter-spacing:.09em;line-height:1.3;text-transform:uppercase;margin-bottom:10px;flex-shrink:0}
+.public-site .banner-system .banner-copy h1{color:inherit;font-size:clamp(24px,2.8vw,52px);line-height:1.12;letter-spacing:-.035em;text-wrap:balance;margin:0 0 16px;max-width:18ch;overflow-wrap:anywhere;flex-shrink:0}
+.public-site .banner-system .banner-copy p{color:inherit;font-size:clamp(14px,1.05vw,18px);line-height:1.5;margin:0 0 20px;max-width:42ch;flex-shrink:0}
+.public-site .banner-system .banner-cta{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;background:var(--banner-accent);color:white;padding:12px 24px;min-height:44px;border-radius:99px;font-weight:700;font-size:16px;text-decoration:none;position:relative}
+.public-site .banner-system [data-tone=dark] .banner-copy{color:#fff;text-shadow:0 1px 8px #0004}
+.public-site .banner-system [data-tone=dark] .banner-cta{background:white;color:var(--banner-accent);text-shadow:none}
+.banner-art-link{position:absolute;inset:0;display:block}.banner-cta:focus-visible,.banner-art-link:focus-visible{outline:3px solid currentColor;outline-offset:-4px}
+.public-site .banner-system .legacy-product .banner-art{left:53%;right:5%;top:8%;bottom:8%}
+.public-site .banner-system .legacy-product .banner-art img{mix-blend-mode:multiply}
+.public-site .banner-system .banner-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:38px;height:44px;background:#ffffffeb;border:0;border-radius:50%;color:#155b46;display:grid;place-items:center}
+.public-site .banner-system .banner-prev{left:10px}.public-site .banner-system .banner-next{right:10px}
+.public-site .banner-system .hero-controls{padding:0;min-height:44px;margin:0;justify-content:center}.public-site .banner-system .carousel-dots{gap:0}.public-site .banner-system .carousel-dots>button{width:32px;min-width:32px;height:40px}.public-site .banner-system .carousel-dots>button::after{width:8px;height:8px;inset:calc(50% - 4px)}
+@media(min-width:701px) and (max-width:1100px){.public-site .banner-system .banner-copy{width:57%;padding:22px 32px 14px 64px}.public-site .banner-system .banner-copy h1{font-size:clamp(22px,2.7vw,30px);margin-bottom:10px}.public-site .banner-system .banner-copy p{font-size:14px;line-height:1.35;margin-bottom:12px}.public-site .banner-system .banner-label{font-size:10px;margin-bottom:7px}.public-site .banner-system .banner-cta{font-size:14px;padding:9px 18px;min-height:38px}}
+@media(max-width:700px){
+.public-site .cms-hero.banner-system{width:100%;padding:0}.public-site .cms-hero.banner-system .banner-stage{border-radius:0}.public-site .banner-system .hero-slides{aspect-ratio:3/4}
+.public-site .banner-system .banner-copy{inset:0 0 auto;width:100%;max-height:53%;padding:36px 32px 0;justify-content:flex-start}
+.public-site .banner-system .banner-label{font-size:10px;margin-bottom:8px}.public-site .banner-system .banner-copy h1{font-size:clamp(22px,5.8vw,36px);line-height:1.1;margin-bottom:10px;max-width:20ch}.public-site .banner-system .banner-copy p{font-size:14px;line-height:1.35;margin-bottom:12px}.public-site .banner-system .banner-cta{font-size:14px;padding:10px 20px;min-height:40px}
+.public-site .banner-system .legacy-product .banner-art{inset:54% 10% 4%}.public-site .cms-hero.banner-system .banner-arrow{display:none}
+}
+@media(prefers-reduced-motion:reduce){.public-site .banner-system .banner-frame{transition:none}}

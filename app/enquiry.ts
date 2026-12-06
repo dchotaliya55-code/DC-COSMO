@@ -1,0 +1,7 @@
+export type EnquiryType='treatments'|'products'|'equipment'|'general'|'institute';
+export type EnquiryInput={type:EnquiryType;item?:string;name:string;phone:string;preferred?:string;quantity?:string;business?:string;requirements?:string;message?:string};
+export function enquiryMessage(v:EnquiryInput){
+ const intro=v.type==='institute'?`I would like to enquire about Institute / Professional Courses${v.item?' — '+v.item:''}. Please share course details, admissions, eligibility, fees, schedules and certification information.`:v.type==='treatments'?`I would like to request a consultation${v.item?' for '+v.item:''}.`:v.type==='products'?`I would like to enquire about ${v.item||'a product'}, quantity ${v.quantity||'1'}. Please let me know its availability and purchasing details.`:v.type==='equipment'?`I would like a quotation${v.item?' for '+v.item:''}.`:'I would like to make a general enquiry.';
+ return ['Hello DC COSMO CLINIC,',intro,v.preferred&&`Preferred appointment: ${v.preferred}`,v.business&&`Clinic / business: ${v.business}`,v.requirements&&`Requirements: ${v.requirements}`,`Name: ${v.name}`,`Contact number: ${v.phone}`,v.message&&`Message: ${v.message}`].filter(Boolean).join('\n');
+}
+export function enquiryUrl(number:string|undefined,verified:boolean|undefined,message:string){const digits=(number||'').replace(/[\s()+-]/g,'');return verified&&/^\d{8,15}$/.test(digits)?`https://wa.me/${digits}?text=${encodeURIComponent(message)}`:null}

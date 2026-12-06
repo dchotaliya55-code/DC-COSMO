@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {activeBanners,filterCatalogue,whatsappLink,safeDestination} from '../app/catalog.ts';
+import {entrySchema} from '../app/admin-schema.ts';
+import {seed} from '../app/content.ts';
+import {mergeContent} from '../app/content-merge.ts';
+test('legacy records remain valid without migrations',()=>{for(const item of seed)assert.equal(entrySchema.safeParse(item).success,true,item.id)});
+test('multiple banners respect publish, enabled and order; legacy banner remains enabled',()=>{const b=seed[0];assert.deepEqual(activeBanners([b,{...b,id:'second',order:-1},{...b,id:'disabled',enabled:false},{...b,id:'draft',published:false}]).map(x=>x.id),['second','banner'])});
+test('category inference supports legacy products and explicit editor choices',()=>{assert.deepEqual(filterCatalogue(seed,'products','serums').map(x=>x.id),['dew']);assert.equal(filterCatalogue(seed,'products','sun-protection').length,0);assert.equal(filterCatalogue(seed,'treatments','hair')[0].id,'scalp-ritual');assert.equal(filterCatalogue([{...seed[2],catalogCategory:'body-care'}],'products','body-care').length,1)});
+test('WhatsApp needs a verified valid number and encodes enquiry text',()=>{assert.equal(whatsappLink('12345678901',false),null);assert.equal(whatsappLink('fake',true),null);assert.match(whatsappLink('+91 98765 43210',true,'Skin & hair')!,/^https:\/\/wa.me\/919876543210\?text=/);assert.match(whatsappLink('919876543210',true,'Skin & hair')!,/Skin%20%26%20hair/)});
+test('destinations reject scripts, insecure URLs and protocol-relative links',()=>{for(const value of ['javascript:alert(1)','http://example.com','//example.com','/studio'])assert.equal(safeDestination(value),false);assert.equal(safeDestination('/products?category=serums'),true);assert.equal(safeDestination('https://example.com/privacy'),true)});
+test('new banner edits preserve all independent live records',()=>{const article={...seed.find(x=>x.kind==='journal')!,body:'Existing full article from database'};const rows=[{id:article.id,data:JSON.stringify(article)},{id:'second-banner',data:JSON.stringify({...seed[0],id:'second-banner'})}];const merged=mergeContent(seed,rows);assert.equal(merged.find(x=>x.id===article.id)?.body,article.body);assert.equal(activeBanners(merged).length,2)});
+test('contact updates enforce fixed id and validated destinations',()=>{assert.equal(entrySchema.safeParse({id:'clinic-contact',kind:'contact',title:'Contact',description:'',published:true,contact:{whatsappNumber:'+91 98765 43210',whatsappVerified:true,instagram:'https://instagram.com/example'}}).success,true);assert.equal(entrySchema.safeParse({id:'wrong',kind:'contact',title:'Contact',description:'',published:true}).success,false)});

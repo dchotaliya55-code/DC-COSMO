@@ -1,0 +1,32 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import React from 'react';
+import {act,create} from 'react-test-renderer';
+import {useCarousel} from '../app/use-carousel.ts';
+import {activeBanners} from '../app/catalog.ts';
+import type {Entry} from '../app/content.ts';
+test('actual carousel hook advances at five seconds, wraps, pauses and resumes',async t=>{
+ t.mock.timers.enable({apis:['setTimeout','setInterval']});
+ const events=new EventTarget();let reduced=false;const media=new EventTarget();Object.assign(media,{get matches(){return reduced}});Object.defineProperty(media,'matches',{get:()=>reduced});
+ Object.assign(globalThis,{IS_REACT_ACT_ENVIRONMENT:true,window:new EventTarget(),matchMedia:()=>media,document:Object.assign(events,{hidden:false})});
+ const slides=[0,1,2].map(n=>({id:String(n),kind:'settings',title:String(n),description:'',published:true,enabled:true,order:n}));
+ let state:ReturnType<typeof useCarousel>;function Harness({items}:{items:Entry[]}){state=useCarousel(activeBanners(items));return React.createElement('span',null,state.i)}
+ let renderer:ReturnType<typeof create>;await act(async()=>{renderer=create(React.createElement(Harness,{items:slides}))});
+ await act(async()=>t.mock.timers.tick(4999));assert.equal(state!.i,0);await act(async()=>t.mock.timers.tick(1));assert.equal(state!.i,1);
+ await act(async()=>t.mock.timers.tick(5000));assert.equal(state!.i,2);await act(async()=>t.mock.timers.tick(5000));assert.equal(state!.i,0);
+ await act(async()=>state!.activity());await act(async()=>t.mock.timers.tick(4999));assert.equal(state!.i,0);await act(async()=>t.mock.timers.tick(1));assert.equal(state!.i,1);
+ await act(async()=>state!.setFocused(true));await act(async()=>t.mock.timers.tick(10000));assert.equal(state!.i,1);await act(async()=>state!.setFocused(false));await act(async()=>t.mock.timers.tick(5000));assert.equal(state!.i,2);
+ await act(async()=>state!.move(1));assert.equal(state!.i,0);await act(async()=>t.mock.timers.tick(5000));assert.equal(state!.i,1);
+ await act(async()=>state!.select(2));assert.equal(state!.i,2);
+ await act(async()=>state!.setPaused(true));await act(async()=>t.mock.timers.tick(10000));assert.equal(state!.i,2);await act(async()=>state!.setPaused(false));await act(async()=>t.mock.timers.tick(5000));assert.equal(state!.i,0);
+ await act(async()=>{Object.assign(document,{hidden:true});events.dispatchEvent(new Event('visibilitychange'))});await act(async()=>t.mock.timers.tick(10000));assert.equal(state!.i,0);await act(async()=>{Object.assign(document,{hidden:false});events.dispatchEvent(new Event('visibilitychange'))});await act(async()=>t.mock.timers.tick(5000));assert.equal(state!.i,1);
+ await act(async()=>{reduced=true;media.dispatchEvent(new Event('change'))});await act(async()=>t.mock.timers.tick(10000));assert.equal(state!.i,1);await act(async()=>{reduced=false;media.dispatchEvent(new Event('change'))});
+ await act(async()=>renderer!.update(React.createElement(Harness,{items:[slides[0]]})));assert.equal(state!.rotating,false);await act(async()=>t.mock.timers.tick(10000));assert.equal(state!.i,0);
+ await act(async()=>renderer!.update(React.createElement(Harness,{items:slides.map(s=>({...s,autoRotate:false}))})));assert.equal(state!.rotating,true);await act(async()=>t.mock.timers.tick(5000));assert.equal(state!.i,1);
+ await act(async()=>renderer!.update(React.createElement(Harness,{items:slides})));
+ await act(async()=>{Object.assign(document,{hidden:true});document.dispatchEvent(new Event('visibilitychange'))});
+ await act(async()=>t.mock.timers.tick(6000));const beforeRestore=state!.i;
+ await act(async()=>{Object.assign(document,{hidden:false});window.dispatchEvent(new Event('pageshow'))});
+ await act(async()=>t.mock.timers.tick(5000));assert.equal(state!.i,(beforeRestore+1)%3,'page restoration clears stale hidden pause');
+ await act(async()=>renderer!.unmount());
+});

@@ -1,0 +1,135 @@
+[
+  {
+    "id": "institute-main",
+    "kind": "institute",
+    "title": "Professional Diploma in Medical Cosmetology, Trichology & Laser Science",
+    "description": "Explore professional training from DC COSMO CLINIC & INSTITUTE PVT. LTD., with subject areas in Skin & Body, Trichology and Laser.",
+    "body": "The company catalogue presents a programme combining skin, body, hair and laser subject areas. Enquire with the institute about the programme appropriate to your background.\n\nAdmissions, eligibility, duration, fees, schedules, faculty credentials and certification details are confirmed directly by the institute.",
+    "published": true,
+    "ctaText": "Enquire About Courses",
+    "catalogueSource": "DC Cosmo Catalogue · page 24",
+    "cataloguePages": [
+      24
+    ],
+    "privateNotes": "Catalogue says Recognized Certification; recognition/accreditation unverified and not claimed. Laser final topic Nonsurgical Skin And Hair Permanent is incomplete and omitted pending confirmation. Faculty qualifications and facilities not independently verified. Registration references in PDF: Dr Heena Patel 348/89; Dr Charmi Patel 41093. Do not present as verified licensing.",
+    "institute": {
+      "areas": [
+        {
+          "title": "Skin & Body",
+          "topics": [
+            "Chemical peel",
+            "Hydra facial",
+            "Cryo therapy",
+            "High frequency",
+            "Microneedling",
+            "BB Glow",
+            "Medi facial",
+            "Face lifting",
+            "Korean glass skin facial",
+            "Glutathione IV",
+            "Skin tightening",
+            "Dark neck",
+            "Wart removal",
+            "Tightening upper eyelid",
+            "Tightening lower eyelid",
+            "Belly skin reduction",
+            "Age spot removal",
+            "Scar reduction",
+            "Stretch mark reduction"
+          ]
+        },
+        {
+          "title": "Trichology",
+          "topics": [
+            "Hair anatomy",
+            "Hair growth cycle",
+            "Hair types",
+            "Hair problems",
+            "Hair disease",
+            "Dandruff treatment",
+            "Lice treatment",
+            "Hair growth",
+            "Split ends",
+            "Dry & frizzy hair",
+            "Hair mask",
+            "Laser comb",
+            "Derma roller",
+            "Theory PRP GFC"
+          ]
+        },
+        {
+          "title": "Laser",
+          "topics": [
+            "Tattoo removal",
+            "Carbon peel",
+            "Permanent hair removal",
+            "Silver Doll facial",
+            "Black Doll facial",
+            "Skin lightening",
+            "Acne",
+            "Anti ageing",
+            "Weightloss course"
+          ]
+        }
+      ],
+      "benefits": [
+        "Hands-on practical training",
+        "Certification information available on enquiry",
+        "Clinic setup guidance",
+        "Advanced medical technique topics",
+        "Equipment access described in the catalogue",
+        "Faculty information available on enquiry"
+      ],
+      "enquiryTopics": [
+        "course details",
+        "admissions",
+        "eligibility",
+        "fees",
+        "schedules",
+        "certification"
+      ]
+    }
+  },
+  {
+    "id": "clinic-contact",
+    "kind": "contact",
+    "title": "Clinic & institute contact",
+    "description": "Official contact information supplied in the company catalogue.",
+    "published": true,
+    "catalogueSource": "DC Cosmo Catalogue · pages 1 and 24",
+    "cataloguePages": [
+      1,
+      24
+    ],
+    "privateNotes": "Telephone numbers are supplied in the catalogue; WhatsApp ownership not confirmed. Facebook display name DC Cosmo Clinic only; exact URL not confirmed. Catalogue registration numbers retained in Institute notes, not independently verified.",
+    "contact": {
+      "phone": "+91 80970 98373",
+      "email": "info@dccosmoclinic.com",
+      "whatsappVerified": false,
+      "branchOneName": "Location 1",
+      "branchOneAddress": "Shop No. 20 & 21, Building No. 1, 2 & 3, Opp. Bharat Gas Office, Sector 11, Shanti Nagar, Mira Road East, Thane, Maharashtra 401107, India.",
+      "branchTwoName": "Location 2",
+      "branchTwoAddress": "Shop No. 11, Building No. B-2, Anandmayee Shantinagar CHS Ltd., Opp. Bharat Gas Office, Shanti Nagar, Sector No. 11, Mira Road East, Thane, Maharashtra 401107, India.",
+      "instagram": "https://www.instagram.com/dccosmoclinic/",
+      "youtube": "https://www.youtube.com/@DCcosmoClinic02",
+      "facebookName": "DC Cosmo Clinic",
+      "companyWebsite": "https://www.dccosmoclinic.com",
+      "rightsHolder": "DC COSMO CLINIC & INSTITUTE PVT. LTD.",
+      "people": [
+        {
+          "name": "Dr. Heena Patel",
+          "phone": "+91 80970 98373"
+        },
+        {
+          "name": "Dr. Charmi Patel",
+          "phone": "+91 99300 76727"
+        },
+        {
+          "name": "Manisha Machhi",
+          "role": "Manager",
+          "phone": "+91 88509 68896"
+        }
+      ]
+    }
+  }
+]

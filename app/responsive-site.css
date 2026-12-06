@@ -1,0 +1,129 @@
+/* Shared responsive refinements. Existing palette, type family and page order retained. */
+.public-site{overflow:visible}
+.public-site .section{width:min(100%,1440px);padding:clamp(2.75rem,5vw,5rem) clamp(1rem,3.3vw,3rem)}
+.public-site h1{font-size:clamp(2rem,1.3rem + 2.7vw,3.875rem);overflow-wrap:break-word}
+.public-site :is(.section-head,.card-content,.detail-summary,.article-prose,.information-block,.footer-branch,.location-content){min-width:0;overflow-wrap:anywhere}
+.public-site :is(.care-grid,.catalogue-grid,.detail-grid,.business-bento,.clinic-footer,.contact-layout,.about-layout,.information-grid,.journal-home-grid)>*{min-width:0}
+.public-site .button{max-width:100%;white-space:normal;text-align:center;min-height:3rem}
+.public-site .page-heading{padding-inline:clamp(1rem,4vw,3rem)}
+.public-site .site-header{width:100%;height:auto;min-height:5.625rem;padding:0 clamp(1rem,2.3vw,3rem)}
+.public-site .site-header .brand-logo{width:clamp(10rem,13vw,12rem);flex-shrink:0}
+.public-site .site-header .header-cta{white-space:nowrap;flex-shrink:0}
+.public-site .clinic-nav{min-width:0;gap:clamp(.625rem,1.2vw,1.5rem)}
+.public-site .nav-group:last-of-type .dropdown{left:auto;right:0}
+.public-site .announcement-strip>div>p{min-width:0;overflow-wrap:anywhere}
+.public-site .discovery-bar{margin:1rem auto 0;width:min(calc(100% - 2 * clamp(1rem,3.3vw,3rem)),1344px)}
+.public-site .discovery-bar>a{min-width:0}
+.public-site .discovery-bar small{line-height:1.5}
+.public-site .detail-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem)}
+.public-site .gallery-stage>img,.public-site .gallery-thumbnails img{object-fit:contain}
+.public-site .entry-card:is(.products,.equipment) .card-image>img{object-fit:contain;padding:.75rem}
+.public-site .entry-card.events .card-image>img{object-fit:contain}
+.public-site .gallery-thumbnails{flex-wrap:wrap}
+.public-site .detail-enquiry>.button{min-width:0}
+.public-site .breadcrumbs{flex-wrap:wrap;overflow-wrap:anywhere}
+.public-site .detail-tabs{max-width:100%;overflow-x:auto;scrollbar-width:thin}
+.public-site .detail-tabs>button{flex-shrink:0}
+.public-site .specification-list>div{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+.public-site .specification-list :is(dt,dd){min-width:0;overflow-wrap:anywhere}
+.public-site .article-prose :is(a,li,p){overflow-wrap:anywhere}
+.public-site .article-cover{max-width:100%;height:auto}
+.public-site .clinic-footer{grid-template-columns:minmax(0,1.15fr) minmax(0,.8fr) minmax(0,1fr) minmax(0,1.1fr);gap:clamp(1.25rem,3vw,2.5rem)}
+.public-site .footer-bottom{flex-wrap:wrap;gap:1rem}
+.public-site .footer-contact-line{display:block}
+.public-site .footer-contact-line>svg{display:inline-block;margin-right:.5rem}
+.public-site .social-links{flex-wrap:wrap}
+.public-site .whatsapp-widget{right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));max-width:calc(100vw - 2rem)}
+.public-site .enquiry-widget .whatsapp-panel{width:min(26.25rem,calc(100vw - 2rem));max-height:calc(100dvh - 6.5rem)}
+.public-site .whatsapp-panel-body{min-height:0}
+.public-site .enquiry-widget :is(input,select,textarea){max-width:100%;min-width:0;font-size:1rem}
+.public-site .image-dialog{max-width:calc(100vw - 2rem)}
+/* The banner has one stable track; every slide contributes to its content height. */
+.public-site .cms-hero{background:transparent;width:min(100%,1728px);margin:0 auto;padding:clamp(1rem,2vw,2rem) clamp(1rem,3.3vw,3rem) .5rem}
+.public-site .cms-hero .banner-stage{position:relative;background:var(--mint);border:1px solid var(--line);border-radius:clamp(1.125rem,2.3vw,2.5rem);isolation:isolate;overflow:hidden}
+.public-site .cms-hero .hero-slides{display:grid;overflow:visible}
+.public-site .cms-hero .hero-slide{width:100%;max-width:none;margin:0;grid-area:1/1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0;align-items:stretch;padding:0;min-height:clamp(25rem,32vw,38rem);opacity:0;visibility:hidden;transform:none;transition:opacity .55s ease,visibility .55s;pointer-events:none}
+.public-site .cms-hero .hero-slide.current{opacity:1;visibility:visible;pointer-events:auto}
+.public-site .cms-hero .clinic-hero-copy{align-self:center;min-width:0;padding:clamp(2rem,4vw,4.5rem) clamp(3.75rem,5.6vw,6rem)}
+.public-site .cms-hero .clinic-hero-copy h1{font-size:clamp(2rem,1rem + 2.7vw,3.75rem);line-height:1.15;letter-spacing:-.04em;margin:1rem 0 1.25rem;animation:none}
+.public-site .cms-hero .clinic-hero-copy>p{max-width:36rem;font-size:clamp(1rem,.85rem + .35vw,1.1875rem);line-height:1.75;margin-bottom:1.5rem;animation:none}
+.public-site .cms-hero .hero-label{font-size:.875rem;line-height:1.5;letter-spacing:.02em;animation:none;overflow-wrap:anywhere}
+.public-site .cms-hero .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;animation:none}
+.public-site .cms-hero .hero-actions>a{animation:none;max-width:100%}
+.public-site .cms-hero .hero-visual{min-width:0;min-height:0;align-self:stretch;padding:0;position:relative;background:#e5f0e8;animation:none}
+.public-site .cms-hero .hero-visual picture{position:absolute;inset:0;display:block}
+.public-site .cms-hero .hero-visual img{display:block;width:100%;height:100%;max-width:100%;object-fit:var(--banner-fit,contain);object-position:var(--banner-position,center)}
+.public-site .cms-hero .banner-image-caption{position:absolute;bottom:1rem;right:1rem;max-width:calc(100% - 2rem);background:#ffffffdf;padding:.25rem .5rem;border-radius:.5rem;font-size:.8125rem}
+.public-site .cms-hero .banner-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:2.875rem;height:2.875rem;border-radius:50%;background:#ffffffed;color:var(--green);border:1px solid #155b4640;box-shadow:0 2px 10px #12352b12}
+.public-site .cms-hero .banner-arrow:hover{background:var(--green);color:white}
+.public-site .cms-hero .banner-prev{left:clamp(.5rem,1vw,1rem)}
+.public-site .cms-hero .banner-next{right:clamp(.5rem,1vw,1rem)}
+.public-site .cms-hero .hero-controls{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.75rem;margin:0;padding:.75rem 0 .25rem;min-height:3.75rem}
+.public-site .cms-hero .carousel-dots{display:flex;gap:.125rem;align-items:center}
+.public-site .cms-hero .carousel-dots>button{position:relative;width:2.75rem;height:2.75rem;min-width:2.75rem;min-height:2.75rem;border:0;padding:0;border-radius:50%;background:transparent}
+.public-site .cms-hero .carousel-dots>button::after{content:'';position:absolute;inset:calc(50% - 5px);width:10px;height:10px;border-radius:50%;border:1px solid var(--green);background:white}
+.public-site .cms-hero .carousel-dots>button[aria-current=true]::after{background:var(--green)}
+.public-site .cms-hero .hero-controls>.banner-play{width:2.75rem;height:2.75rem;min-height:2.75rem;border:1px solid var(--line);background:white;border-radius:50%;padding:0;display:grid;place-items:center;color:var(--green)}
+.public-site .cms-hero .banner-rotation-note{font-size:.875rem;line-height:1.5;color:var(--muted);flex-basis:100%;text-align:center}
+.public-site .cms-hero .slide-count{font-size:.875rem}
+.public-site .cms-hero .banner-image{grid-template-columns:1fr;position:relative;aspect-ratio:2.55;min-height:0}
+.public-site .cms-hero .banner-image .hero-visual{grid-area:1/1;min-height:100%}
+.public-site .cms-hero .banner-image-copy{grid-area:1/1;position:relative;z-index:1;align-self:end;padding:clamp(1.5rem,4vw,3rem) clamp(3.75rem,5.6vw,6rem);pointer-events:none}
+.public-site .cms-hero .banner-image-copy .hero-actions{pointer-events:auto}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media(max-width:1200px){
+ .public-site .site-header{min-height:5rem}
+ .public-site .clinic-nav{gap:0}
+ .public-site .clinic-nav.mobile-open{max-height:calc(100dvh - 5rem)}
+ .public-site .nav-group:last-of-type .dropdown{left:auto;right:auto}
+ .public-site .cms-hero .hero-slide{min-height:26rem}
+ .public-site .cms-hero .clinic-hero-copy{padding:2rem 3.75rem}
+ .public-site .cms-hero .banner-image{min-height:0}
+}
+@media(max-width:1000px){
+ .public-site .clinic-footer{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .public-site .catalogue-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .public-site .care-grid{gap:1rem}
+ .public-site .care-card{padding:1.25rem 1.25rem 0}
+ .public-site .care-image{margin-inline:-1.25rem}
+ .public-site .care-card h3{font-size:1.375rem}
+ .public-site .cms-hero .hero-slide{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}
+ .public-site .cms-hero .banner-image{grid-template-columns:1fr}
+ .public-site .cms-hero .clinic-hero-copy h1{font-size:clamp(1.75rem,3.8vw,2.6rem)}
+}
+@media(max-width:700px){
+ .public-site .section-head{flex-wrap:wrap;align-items:flex-start;gap:1rem}
+ .public-site .catalogue-grid,.public-site .related-section .catalogue-grid{grid-template-columns:1fr}
+ .public-site .detail-grid,.public-site .contact-layout,.public-site .about-layout,.public-site .information-grid{grid-template-columns:1fr}
+ .public-site .care-grid,.public-site .business-bento,.public-site .journal-home-grid{grid-template-columns:1fr}
+ .public-site .clinic-footer{grid-template-columns:minmax(0,1fr)}
+ .public-site .discovery-bar{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .public-site .discovery-bar strong{font-size:.875rem}
+ .public-site .discovery-bar small{font-size:.8125rem}
+ .public-site .detail-final-cta{display:block}
+ .public-site .detail-final-cta>.button{margin-top:1rem}
+ .public-site .announcement-strip{padding:1rem}
+ .public-site .cms-hero .hero-slide{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;min-height:0}
+ .public-site .cms-hero .hero-visual{grid-row:1;aspect-ratio:5/4;min-height:0}
+ .public-site .cms-hero .hero-visual img{object-fit:var(--banner-mobile-fit,contain)}
+ .public-site .cms-hero .clinic-hero-copy{padding:1.75rem 1.375rem 2rem;align-self:start}
+ .public-site .cms-hero .clinic-hero-copy h1{font-size:clamp(1.75rem,6vw,2.5rem);margin:.75rem 0 1rem}
+ .public-site .cms-hero .clinic-hero-copy>p{font-size:1rem}
+ .public-site .cms-hero .hero-actions{display:flex;flex-direction:column;align-items:stretch}
+ .public-site .cms-hero .banner-arrow{top:clamp(7rem,29vw,12rem);width:2.75rem;height:2.75rem}
+ .public-site .cms-hero .hero-label{font-size:.875rem}
+ .public-site .cms-hero .banner-image{aspect-ratio:5/6;display:grid;grid-template-rows:1fr auto}
+ .public-site .cms-hero .banner-image .hero-visual{aspect-ratio:auto;grid-row:1/3;grid-area:1/1/3/2}
+ .public-site .cms-hero .banner-image-copy{grid-area:2/1;padding:1.5rem 3.75rem}
+ .public-site .cms-hero .banner-image .banner-image-copy .hero-actions{gap:.5rem}
+ .public-site .cms-hero .banner-rotation-note{padding-inline:.5rem}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .public-site .enquiry-widget .whatsapp-panel{max-height:calc(100dvh - 5.25rem)}
+ .public-site .site-header{min-height:4rem}
+}
+@media(prefers-reduced-motion:reduce){.public-site .cms-hero .hero-slide{transition:none!important}}
+@media(max-width:1200px){.public-site .site-header .header-cta{display:none}}
+/* Catalogue additions retain the existing design tokens and responsive layout. */
+.catalogue-facts{margin:24px 0}.catalogue-facts>div{display:flex;gap:16px;padding:10px 0;border-bottom:1px solid #dce5e5}.catalogue-facts dt{font-weight:600;min-width:110px}.catalogue-facts dd{margin:0}.catalogue-search{display:block;max-width:440px;margin:20px 0;font-size:14px}.catalogue-search input{display:block;width:100%;padding:14px 16px;margin-top:8px;border:1px solid #c9d7d7;border-radius:10px;background:white;font:inherit}.professional-filters{flex-wrap:wrap;white-space:normal}.load-more{margin:32px auto;display:flex}.institute-intro{max-width:950px}.institute-intro h2{font-size:clamp(28px,3.7vw,48px);line-height:1.2}.institute-intro p{max-width:75ch;margin:24px 0}.institute-areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.institute-areas article{padding:30px;background:#f1f7f7;border-radius:20px}.institute-areas h2{font-size:28px;margin:24px 0}.institute-areas ul{padding-left:22px;line-height:1.9}.institute-enquiry{background:#eaf4f3;border-radius:24px;margin-bottom:70px}.institute-enquiry .button{margin:12px 16px 0 0}.contact-people{display:grid;gap:16px;margin:24px 0}.contact-person a{display:block;text-decoration:underline}.private-import-note{padding:18px;background:#fff5df;border-radius:8px}.variant-editor{padding:18px;border:1px solid #dce5e5;margin:12px 0;border-radius:10px}.variant-editor .check{display:flex;gap:12px}.catalogue-import-image{object-fit:contain!important;transform:none!important;background:white}
+@media(max-width:900px){.institute-areas{grid-template-columns:1fr}.institute-enquiry{border-radius:0}.institute-areas article{padding:24px}}
