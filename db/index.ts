@@ -162,7 +162,7 @@ export async function readMediaBlob(
   }
 
   const store = getStore(MEDIA_STORE_NAME);
-  const entry = await store.getWithMetadata(key, { type: "stream" });
+  const entry = await store.getWithMetadata(key, { type: "arrayBuffer" });
   if (!entry) return null;
   const contentType =
     typeof entry.metadata?.contentType === "string"
