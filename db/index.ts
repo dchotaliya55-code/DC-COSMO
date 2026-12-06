@@ -147,6 +147,7 @@ export async function readMediaBlob(
   if (isLocalFallbackEnabled()) {
     const candidates = [
       path.join(localDataDir(), "media", key),
+      path.join(process.cwd(), "public", "seed-media", key),
       path.resolve(process.cwd(), "../DC-COSMO-UPLOADED-MEDIA/objects", key),
     ];
     for (const filePath of candidates) {

@@ -1,4 +1,5 @@
 import { readMediaBlob } from "../../../../db";
+import { SEED_MEDIA_KEYS } from "../../../seed-media-keys";
 
 export async function GET(
   _req: Request,
@@ -11,6 +12,15 @@ export async function GET(
 
   const media = await readMediaBlob(key);
   if (!media) {
+    if (SEED_MEDIA_KEYS.has(key)) {
+      return new Response(null, {
+        status: 302,
+        headers: {
+          Location: `/seed-media/${key}`,
+          "Cache-Control": "public, max-age=3600",
+        },
+      });
+    }
     return new Response("Not found", { status: 404 });
   }
 

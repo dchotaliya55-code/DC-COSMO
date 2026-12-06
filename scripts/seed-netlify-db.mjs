@@ -6,12 +6,7 @@ const rowsPath = path.resolve(
   process.env.SEED_ROWS_PATH || "../DC-COSMO-DATABASE-EXPORT/content-rows.json",
 );
 
-const rows = JSON.parse(readFileSync(rowsPath, "utf8")) as Array<{
-  id: string;
-  kind: string;
-  data: unknown;
-  updated_at: string;
-}>;
+const rows = JSON.parse(readFileSync(rowsPath, "utf8"));
 
 const db = getDatabase(
   process.env.NETLIFY_DB_URL

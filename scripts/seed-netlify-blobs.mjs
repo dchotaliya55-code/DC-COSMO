@@ -1,10 +1,12 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { getStore } from "@netlify/blobs";
 
-const mediaDir = path.resolve(
-  process.env.SEED_MEDIA_DIR || "../DC-COSMO-UPLOADED-MEDIA",
-);
+const defaultMediaDir = existsSync(path.resolve("../DC-COSMO-UPLOADED-MEDIA"))
+  ? path.resolve("../DC-COSMO-UPLOADED-MEDIA")
+  : path.resolve("public/seed-media");
+
+const mediaDir = path.resolve(process.env.SEED_MEDIA_DIR || defaultMediaDir);
 const siteID = process.env.NETLIFY_SITE_ID;
 const token = process.env.NETLIFY_AUTH_TOKEN;
 
@@ -15,9 +17,16 @@ if (!siteID || !token) {
   process.exit(1);
 }
 
-const manifest = JSON.parse(
-  readFileSync(path.join(mediaDir, "manifest.json"), "utf8"),
-) as Array<{ key: string; type: string }>;
+const manifestPath = path.join(mediaDir, "manifest.json");
+if (!existsSync(manifestPath)) {
+  console.error(`Missing manifest.json at ${manifestPath}`);
+  process.exit(1);
+}
+
+const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
+const objectsDir = existsSync(path.join(mediaDir, "objects"))
+  ? path.join(mediaDir, "objects")
+  : mediaDir;
 
 const store = getStore({
   name: "dc-cosmo-media",
@@ -27,7 +36,7 @@ const store = getStore({
 
 let uploaded = 0;
 for (const item of manifest) {
-  const bytes = readFileSync(path.join(mediaDir, "objects", item.key));
+  const bytes = readFileSync(path.join(objectsDir, item.key));
   await store.set(item.key, new Blob([bytes], { type: item.type }), {
     metadata: { contentType: item.type },
   });

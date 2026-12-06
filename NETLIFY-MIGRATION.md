@@ -35,19 +35,21 @@ You **do not** need to create or pay for an external Postgres database:
    - `STUDIO_SESSION_SECRET` = optional random 32+ char secret
 4. Trigger a redeploy so the new environment variables take effect in SSR & API routes.
 
-## 3. Upload the 167 Images to Netlify Blobs (One-Time Step After First Deploy)
+## 3. Images Included & Optional Blobs Sync
 
-### Seed Netlify Blobs (`dc-cosmo-media`)
-After your site is created on Netlify:
+All **167** existing catalogue and banner images are bundled in `public/seed-media/` inside this repository, and `/api/media/<key>` automatically falls back to `/seed-media/<key>` if Netlify Blobs does not have the key yet—so **all images work immediately on Git deploys without running any upload script first**.
+
+New images or PDFs uploaded through `/studio` (`/api/upload`) are stored in Netlify Blobs (`dc-cosmo-media`) and take priority automatically.
+
+### Optional: Copy the 167 images into Netlify Blobs (`dc-cosmo-media`)
+If you also want the 167 baseline images copied directly into Netlify Blobs:
 1. Copy **Site ID** from Netlify UI (**Project configuration → General → Site details**).
 2. Create a **Personal Access Token** in Netlify UI (**User settings → Applications → Personal access tokens**).
-3. Run:
+3. Run from `DC-COSMO-NETLIFY-READY`:
 ```powershell
 $env:NETLIFY_SITE_ID = "your-site-id"
 $env:NETLIFY_AUTH_TOKEN = "your-netlify-token"
 node scripts/seed-netlify-blobs.mjs
 ```
-
-All 167 images from `../DC-COSMO-UPLOADED-MEDIA/objects` will be served at `/api/media/<key>`.
 
 > **Note:** If you ever need to seed a separate Postgres database manually, `scripts/seed-netlify-db.mjs` is still included (using `NETLIFY_DB_URL` shown under **Data & Storage → Database** in Netlify UI).
